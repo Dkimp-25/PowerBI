@@ -1,0 +1,1501 @@
+area_sqft,bedrooms,bathrooms,location,floor,age_years,furnishing_status,property_type,price_lakhs,property_description
+1290,3,3,Vellore,8,6,Unfurnished,Apartment,22.94,High-rise living with amenities
+4861,3,3,Tirunelveli,1,4,Semi-Furnished,Villa,274.01,Luxury living with premium amenities
+5148,0,0,Dindigul,0,0,Unfurnished,Plot,74.14,Land for construction or investment
+4765,4,4,Chennai,2,10,Semi-Furnished,Villa,682.02,Luxury living with premium amenities
+1597,1,2,Erode,12,0,Semi-Furnished,Apartment,76.86,High-rise living with amenities
+6651,0,0,Vellore,0,17,Unfurnished,Plot,121.21,Land for construction or investment
+4795,0,0,Ariyalur,0,1,Unfurnished,Plot,27.07,Land for construction or investment
+6313,0,0,Tirunelveli,0,1,Unfurnished,Plot,152.82,Land for construction or investment
+3161,3,4,Hosur,3,2,Furnished,Independent House,192.23,Standalone house with private space
+3086,4,4,Hosur,2,1,Semi-Furnished,Villa,330.09,Luxury living with premium amenities
+3980,0,0,Kumbakonam,0,1,Unfurnished,Plot,19.12,Land for construction or investment
+1239,3,3,Nagercoil,21,2,Semi-Furnished,Apartment,31.96,High-rise living with amenities
+3977,3,4,Tiruppur,3,1,Semi-Furnished,Independent House,239.58,Standalone house with private space
+5161,0,0,Kumbakonam,0,3,Unfurnished,Plot,27.18,Land for construction or investment
+995,2,3,Vellore,20,4,Unfurnished,Apartment,28.39,High-rise living with amenities
+5666,0,0,Karaikudi,0,0,Unfurnished,Plot,34.44,Land for construction or investment
+4599,0,0,Nagercoil,0,5,Unfurnished,Plot,47.77,Land for construction or investment
+5062,0,0,Karaikudi,0,2,Unfurnished,Plot,28.75,Land for construction or investment
+5479,0,0,Kallakurichi,0,0,Unfurnished,Plot,31.05,Land for construction or investment
+3942,6,4,Chennai,1,12,Furnished,Villa,1000.0,Luxury living with premium amenities
+3548,3,3,Udhagamandalam,1,1,Semi-Furnished,Independent House,121.37,Standalone house with private space
+804,4,4,Thoothukudi,9,3,Semi-Furnished,Apartment,32.17,High-rise living with amenities
+3507,0,0,Dindigul,0,17,Unfurnished,Plot,50.06,Land for construction or investment
+3131,3,3,Tenkasi,2,7,Unfurnished,Independent House,48.14,Standalone house with private space
+1359,1,1,Chennai,3,0,Furnished,Apartment,253.37,High-rise living with amenities
+3114,5,4,Tiruvannamalai,3,1,Unfurnished,Independent House,84.83,Standalone house with private space
+2922,5,4,Krishnagiri,1,2,Unfurnished,Independent House,58.37,Standalone house with private space
+4698,3,3,Ramanathapuram,1,1,Furnished,Villa,123.29,Luxury living with premium amenities
+2692,5,4,Tiruvannamalai,2,1,Unfurnished,Independent House,48.75,Standalone house with private space
+3704,2,2,Salem,3,3,Furnished,Independent House,274.76,Standalone house with private space
+3216,5,4,Tiruvannamalai,1,0,Furnished,Independent House,100.11,Standalone house with private space
+4922,0,0,Chennai,0,21,Unfurnished,Plot,508.51,Land for construction or investment
+2548,4,4,Dharmapuri,1,0,Semi-Furnished,Independent House,51.0,Standalone house with private space
+1323,4,4,Tiruchirappalli,2,8,Furnished,Apartment,66.46,High-rise living with amenities
+6030,4,4,Salem,1,7,Furnished,Villa,456.41,Luxury living with premium amenities
+5931,6,4,Madurai,2,0,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+2440,4,4,Pudukkottai,2,9,Furnished,Independent House,56.68,Standalone house with private space
+1062,2,3,Erode,5,4,Furnished,Apartment,58.06,High-rise living with amenities
+2680,5,4,Ariyalur,3,1,Furnished,Independent House,67.78,Standalone house with private space
+5221,0,0,Udhagamandalam,0,1,Unfurnished,Plot,33.13,Land for construction or investment
+5812,4,4,Erode,2,10,Furnished,Villa,383.46,Luxury living with premium amenities
+6356,5,4,Karaikudi,1,3,Furnished,Villa,255.68,Luxury living with premium amenities
+6042,0,0,Viluppuram,0,7,Unfurnished,Plot,56.32,Land for construction or investment
+967,2,2,Chennai,12,4,Semi-Furnished,Apartment,70.44,High-rise living with amenities
+2976,2,3,Udhagamandalam,1,3,Semi-Furnished,Independent House,75.3,Standalone house with private space
+7846,0,0,Ramanathapuram,0,2,Unfurnished,Plot,48.17,Land for construction or investment
+5630,0,0,Kancheepuram,0,1,Unfurnished,Plot,213.51,Land for construction or investment
+5051,0,0,Ramanathapuram,0,3,Unfurnished,Plot,60.26,Land for construction or investment
+4780,4,4,Madurai,2,2,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+1251,2,3,Kumbakonam,11,7,Unfurnished,Apartment,8.91,High-rise living with amenities
+4287,0,0,Nagapattinam,0,13,Unfurnished,Plot,56.31,Land for construction or investment
+1007,3,3,Coimbatore,19,8,Furnished,Apartment,77.58,High-rise living with amenities
+3610,4,4,Sivaganga,3,8,Furnished,Independent House,33.08,Standalone house with private space
+3219,5,4,Dindigul,3,1,Furnished,Independent House,90.43,Standalone house with private space
+3064,2,3,Dindigul,3,8,Unfurnished,Independent House,79.99,Standalone house with private space
+5968,6,4,Udhagamandalam,2,11,Furnished,Villa,183.23,Luxury living with premium amenities
+4446,0,0,Perambalur,0,1,Unfurnished,Plot,29.89,Land for construction or investment
+1057,2,3,Chennai,19,2,Semi-Furnished,Apartment,108.85,High-rise living with amenities
+5296,4,4,Thanjavur,2,0,Furnished,Villa,217.12,Luxury living with premium amenities
+5891,0,0,Tiruvannamalai,0,3,Unfurnished,Plot,32.44,Land for construction or investment
+3376,0,0,Krishnagiri,0,0,Unfurnished,Plot,52.66,Land for construction or investment
+4579,4,4,Perambalur,1,2,Furnished,Villa,190.76,Luxury living with premium amenities
+2892,5,4,Sivaganga,3,3,Unfurnished,Independent House,57.32,Standalone house with private space
+6106,0,0,Tirupathur,0,6,Unfurnished,Plot,80.29,Land for construction or investment
+3171,5,4,Kallakurichi,3,16,Furnished,Independent House,39.92,Standalone house with private space
+5388,0,0,Nagercoil,0,1,Unfurnished,Plot,40.93,Land for construction or investment
+1720,4,4,Karur,3,1,Unfurnished,Independent House,17.22,Standalone house with private space
+4973,3,4,Tiruppur,2,0,Semi-Furnished,Villa,295.06,Luxury living with premium amenities
+3040,2,3,Ramanathapuram,2,0,Unfurnished,Independent House,43.33,Standalone house with private space
+7463,4,4,Ramanathapuram,1,1,Semi-Furnished,Villa,191.34,Luxury living with premium amenities
+5211,0,0,Pudukkottai,0,0,Unfurnished,Plot,79.63,Land for construction or investment
+5952,0,0,Pudukkottai,0,3,Unfurnished,Plot,56.22,Land for construction or investment
+1473,4,4,Kancheepuram,7,1,Semi-Furnished,Apartment,51.51,High-rise living with amenities
+6627,0,0,Nagercoil,0,6,Unfurnished,Plot,33.95,Land for construction or investment
+7604,0,0,Tiruchirappalli,0,5,Unfurnished,Plot,290.7,Land for construction or investment
+3598,4,4,Madurai,1,3,Furnished,Villa,536.68,Luxury living with premium amenities
+4009,4,4,Vellore,2,0,Furnished,Villa,196.89,Luxury living with premium amenities
+4650,0,0,Vellore,0,4,Unfurnished,Plot,57.33,Land for construction or investment
+3174,0,0,Udhagamandalam,0,5,Unfurnished,Plot,44.77,Land for construction or investment
+1169,3,3,Tiruvannamalai,19,0,Semi-Furnished,Apartment,15.53,High-rise living with amenities
+889,3,3,Ariyalur,14,13,Furnished,Apartment,5.91,High-rise living with amenities
+7824,0,0,Tirupathur,0,0,Unfurnished,Plot,72.36,Land for construction or investment
+4216,5,4,Krishnagiri,1,12,Furnished,Villa,58.66,Luxury living with premium amenities
+5016,0,0,Tiruvannamalai,0,10,Unfurnished,Plot,50.48,Land for construction or investment
+3542,4,4,Dharmapuri,2,8,Furnished,Independent House,72.77,Standalone house with private space
+2179,3,3,Chennai,1,4,Semi-Furnished,Independent House,330.12,Standalone house with private space
+3088,0,0,Krishnagiri,0,0,Unfurnished,Plot,13.08,Land for construction or investment
+5776,0,0,Pudukkottai,0,11,Unfurnished,Plot,47.36,Land for construction or investment
+3173,4,4,Nagapattinam,3,2,Semi-Furnished,Independent House,40.17,Standalone house with private space
+3521,3,3,Dindigul,1,2,Semi-Furnished,Independent House,58.16,Standalone house with private space
+6282,0,0,Karur,0,10,Unfurnished,Plot,52.78,Land for construction or investment
+3197,2,3,Thoothukudi,3,7,Furnished,Independent House,157.76,Standalone house with private space
+4479,0,0,Erode,0,0,Unfurnished,Plot,88.4,Land for construction or investment
+1215,4,4,Tiruchirappalli,3,11,Semi-Furnished,Apartment,54.03,High-rise living with amenities
+1233,3,3,Tiruchirappalli,8,0,Unfurnished,Apartment,140.11,High-rise living with amenities
+4428,0,0,Kumbakonam,0,0,Unfurnished,Plot,50.29,Land for construction or investment
+4243,2,2,Sivaganga,1,5,Semi-Furnished,Independent House,41.43,Standalone house with private space
+3315,2,2,Tiruvannamalai,1,1,Semi-Furnished,Independent House,78.47,Standalone house with private space
+873,3,4,Madurai,3,1,Semi-Furnished,Apartment,136.05,High-rise living with amenities
+3524,3,3,Dindigul,2,6,Furnished,Independent House,36.9,Standalone house with private space
+6945,0,0,Udhagamandalam,0,5,Unfurnished,Plot,78.67,Land for construction or investment
+6119,0,0,Pudukkottai,0,4,Unfurnished,Plot,70.95,Land for construction or investment
+5131,0,0,Theni,0,1,Unfurnished,Plot,89.36,Land for construction or investment
+4369,0,0,Coimbatore,0,1,Unfurnished,Plot,375.65,Land for construction or investment
+5384,0,0,Tenkasi,0,11,Unfurnished,Plot,50.84,Land for construction or investment
+3227,5,4,Tirunelveli,2,4,Semi-Furnished,Independent House,174.75,Standalone house with private space
+3008,5,4,Dharmapuri,2,4,Unfurnished,Independent House,29.63,Standalone house with private space
+7680,0,0,Pudukkottai,0,3,Unfurnished,Plot,76.35,Land for construction or investment
+5625,6,4,Dindigul,1,1,Semi-Furnished,Villa,219.59,Luxury living with premium amenities
+4214,0,0,Tenkasi,0,0,Unfurnished,Plot,64.97,Land for construction or investment
+3893,0,0,Tiruvannamalai,0,14,Unfurnished,Plot,39.91,Land for construction or investment
+3321,2,2,Vellore,2,15,Furnished,Independent House,91.99,Standalone house with private space
+5164,0,0,Ramanathapuram,0,0,Unfurnished,Plot,51.53,Land for construction or investment
+6571,0,0,Kallakurichi,0,13,Unfurnished,Plot,44.5,Land for construction or investment
+3315,4,4,Ramanathapuram,2,16,Semi-Furnished,Independent House,58.4,Standalone house with private space
+5390,0,0,Dharmapuri,0,9,Unfurnished,Plot,42.68,Land for construction or investment
+4153,5,4,Perambalur,1,9,Furnished,Villa,68.75,Luxury living with premium amenities
+720,4,4,Madurai,13,1,Furnished,Apartment,112.76,High-rise living with amenities
+3142,2,2,Tiruppur,3,13,Furnished,Independent House,90.77,Standalone house with private space
+797,4,4,Tenkasi,24,5,Unfurnished,Apartment,15.59,High-rise living with amenities
+2410,4,4,Salem,3,4,Semi-Furnished,Independent House,129.67,Standalone house with private space
+5730,0,0,Perambalur,0,23,Unfurnished,Plot,20.3,Land for construction or investment
+5587,0,0,Karur,0,10,Unfurnished,Plot,31.21,Land for construction or investment
+2238,4,4,Erode,1,6,Unfurnished,Independent House,40.87,Standalone house with private space
+3722,5,4,Sivaganga,1,2,Unfurnished,Independent House,59.21,Standalone house with private space
+6053,4,4,Tiruvannamalai,2,1,Furnished,Villa,196.85,Luxury living with premium amenities
+6272,0,0,Tirupathur,0,10,Unfurnished,Plot,92.41,Land for construction or investment
+6270,0,0,Udhagamandalam,0,12,Unfurnished,Plot,69.95,Land for construction or investment
+6272,0,0,Perambalur,0,8,Unfurnished,Plot,60.51,Land for construction or investment
+2000,4,4,Karur,1,5,Semi-Furnished,Apartment,38.1,High-rise living with amenities
+6931,0,0,Tiruchirappalli,0,11,Unfurnished,Plot,632.02,Land for construction or investment
+6477,0,0,Kumbakonam,0,2,Unfurnished,Plot,43.97,Land for construction or investment
+4227,3,4,Thoothukudi,2,4,Unfurnished,Villa,179.45,Luxury living with premium amenities
+2842,5,4,Karur,1,0,Unfurnished,Independent House,58.63,Standalone house with private space
+8971,0,0,Kallakurichi,0,1,Unfurnished,Plot,108.68,Land for construction or investment
+2699,0,0,Karur,0,4,Unfurnished,Plot,24.95,Land for construction or investment
+4792,0,0,Kumbakonam,0,0,Unfurnished,Plot,72.43,Land for construction or investment
+1458,1,2,Pudukkottai,12,3,Semi-Furnished,Apartment,25.44,High-rise living with amenities
+947,2,3,Ariyalur,1,4,Semi-Furnished,Apartment,17.72,High-rise living with amenities
+6519,0,0,Kumbakonam,0,0,Unfurnished,Plot,55.51,Land for construction or investment
+1162,1,2,Thoothukudi,16,3,Unfurnished,Apartment,25.88,High-rise living with amenities
+4348,6,4,Perambalur,2,5,Furnished,Villa,157.69,Luxury living with premium amenities
+576,3,3,Nagercoil,15,7,Semi-Furnished,Apartment,5.88,High-rise living with amenities
+5186,5,4,Ariyalur,2,1,Semi-Furnished,Villa,214.1,Luxury living with premium amenities
+925,2,2,Tirupathur,2,0,Semi-Furnished,Apartment,8.15,High-rise living with amenities
+1117,2,2,Thanjavur,8,16,Semi-Furnished,Apartment,8.46,High-rise living with amenities
+1293,2,2,Chennai,18,2,Unfurnished,Apartment,103.71,High-rise living with amenities
+1395,3,3,Coimbatore,19,0,Semi-Furnished,Apartment,97.97,High-rise living with amenities
+4525,3,4,Ramanathapuram,2,3,Furnished,Villa,123.23,Luxury living with premium amenities
+2564,2,3,Kallakurichi,2,6,Semi-Furnished,Independent House,17.91,Standalone house with private space
+2159,2,3,Pudukkottai,3,15,Furnished,Independent House,13.94,Standalone house with private space
+1410,3,4,Tiruppur,13,6,Furnished,Apartment,53.84,High-rise living with amenities
+1751,1,1,Sivaganga,14,2,Semi-Furnished,Apartment,15.08,High-rise living with amenities
+3688,2,3,Tirupathur,2,1,Unfurnished,Independent House,41.74,Standalone house with private space
+1508,1,1,Krishnagiri,14,0,Unfurnished,Apartment,30.92,High-rise living with amenities
+4292,5,4,Tiruchirappalli,2,0,Semi-Furnished,Villa,915.11,Luxury living with premium amenities
+6165,0,0,Tiruchirappalli,0,3,Unfurnished,Plot,385.84,Land for construction or investment
+3516,2,3,Krishnagiri,3,0,Unfurnished,Independent House,84.47,Standalone house with private space
+1000,0,0,Sivaganga,0,0,Unfurnished,Plot,10.81,Land for construction or investment
+859,3,4,Coimbatore,12,2,Unfurnished,Apartment,119.04,High-rise living with amenities
+1612,1,1,Pudukkottai,24,5,Semi-Furnished,Apartment,18.51,High-rise living with amenities
+2046,4,4,Hosur,1,0,Unfurnished,Independent House,100.89,Standalone house with private space
+3960,5,4,Tirunelveli,3,3,Semi-Furnished,Independent House,135.75,Standalone house with private space
+2042,2,3,Vellore,3,9,Semi-Furnished,Independent House,72.12,Standalone house with private space
+871,1,1,Madurai,7,0,Semi-Furnished,Apartment,60.67,High-rise living with amenities
+3308,2,2,Karaikudi,2,5,Semi-Furnished,Independent House,35.15,Standalone house with private space
+5069,5,4,Kumbakonam,2,14,Furnished,Villa,54.36,Luxury living with premium amenities
+4922,0,0,Salem,0,4,Unfurnished,Plot,147.55,Land for construction or investment
+4057,4,4,Vellore,3,3,Semi-Furnished,Independent House,186.33,Standalone house with private space
+3643,0,0,Sivaganga,0,3,Unfurnished,Plot,25.7,Land for construction or investment
+5272,0,0,Udhagamandalam,0,16,Unfurnished,Plot,38.94,Land for construction or investment
+5588,4,4,Vellore,2,11,Furnished,Villa,439.99,Luxury living with premium amenities
+1229,3,3,Tiruvannamalai,6,0,Semi-Furnished,Apartment,27.44,High-rise living with amenities
+4565,0,0,Kancheepuram,0,1,Unfurnished,Plot,124.31,Land for construction or investment
+4615,0,0,Theni,0,0,Unfurnished,Plot,23.08,Land for construction or investment
+6774,0,0,Udhagamandalam,0,5,Unfurnished,Plot,40.27,Land for construction or investment
+1404,3,3,Madurai,21,6,Furnished,Apartment,205.56,High-rise living with amenities
+3204,2,3,Kallakurichi,3,8,Semi-Furnished,Independent House,34.73,Standalone house with private space
+4256,0,0,Tiruppur,0,6,Unfurnished,Plot,137.28,Land for construction or investment
+4439,4,4,Tirunelveli,1,8,Furnished,Villa,427.35,Luxury living with premium amenities
+2986,4,4,Hosur,2,2,Semi-Furnished,Independent House,146.21,Standalone house with private space
+1183,1,2,Viluppuram,10,7,Unfurnished,Apartment,21.74,High-rise living with amenities
+3364,3,4,Tiruppur,2,9,Furnished,Independent House,164.96,Standalone house with private space
+2865,5,4,Tirunelveli,1,2,Semi-Furnished,Independent House,171.88,Standalone house with private space
+5825,6,4,Tirunelveli,1,0,Semi-Furnished,Villa,251.51,Luxury living with premium amenities
+3542,3,3,Dharmapuri,1,11,Unfurnished,Independent House,61.44,Standalone house with private space
+6305,4,4,Madurai,1,1,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+5021,3,4,Hosur,2,11,Furnished,Villa,231.35,Luxury living with premium amenities
+5986,0,0,Karur,0,15,Unfurnished,Plot,47.2,Land for construction or investment
+5304,0,0,Krishnagiri,0,4,Unfurnished,Plot,93.86,Land for construction or investment
+4272,0,0,Tirupathur,0,1,Unfurnished,Plot,31.45,Land for construction or investment
+8638,0,0,Dindigul,0,1,Unfurnished,Plot,48.76,Land for construction or investment
+6158,3,3,Ariyalur,2,7,Unfurnished,Villa,69.87,Luxury living with premium amenities
+3527,5,4,Kallakurichi,1,7,Furnished,Independent House,90.28,Standalone house with private space
+1146,3,3,Ramanathapuram,13,0,Furnished,Apartment,15.16,High-rise living with amenities
+4154,0,0,Erode,0,3,Unfurnished,Plot,56.8,Land for construction or investment
+6962,0,0,Krishnagiri,0,2,Unfurnished,Plot,72.02,Land for construction or investment
+1108,2,2,Tirunelveli,18,0,Furnished,Apartment,51.42,High-rise living with amenities
+3275,2,2,Karur,1,4,Semi-Furnished,Independent House,80.01,Standalone house with private space
+4654,0,0,Vellore,0,0,Unfurnished,Plot,54.0,Land for construction or investment
+5867,0,0,Tiruvannamalai,0,0,Unfurnished,Plot,66.45,Land for construction or investment
+2662,2,3,Ramanathapuram,1,8,Furnished,Independent House,51.34,Standalone house with private space
+4528,6,4,Kallakurichi,1,0,Furnished,Villa,190.97,Luxury living with premium amenities
+1215,1,2,Coimbatore,8,21,Semi-Furnished,Apartment,95.9,High-rise living with amenities
+2034,4,4,Viluppuram,3,8,Unfurnished,Independent House,37.37,Standalone house with private space
+3388,0,0,Krishnagiri,0,14,Unfurnished,Plot,46.96,Land for construction or investment
+2521,3,3,Karur,2,7,Furnished,Independent House,54.54,Standalone house with private space
+2857,3,4,Krishnagiri,2,4,Furnished,Independent House,27.89,Standalone house with private space
+3571,4,4,Nagercoil,2,0,Semi-Furnished,Independent House,110.31,Standalone house with private space
+2893,5,4,Kancheepuram,3,3,Unfurnished,Independent House,67.41,Standalone house with private space
+5472,0,0,Sivaganga,0,0,Unfurnished,Plot,34.45,Land for construction or investment
+2807,5,4,Karur,3,0,Semi-Furnished,Independent House,54.41,Standalone house with private space
+5984,0,0,Nagapattinam,0,6,Unfurnished,Plot,98.9,Land for construction or investment
+4172,6,4,Salem,1,4,Furnished,Villa,204.14,Luxury living with premium amenities
+1119,1,1,Tenkasi,25,1,Semi-Furnished,Apartment,15.09,High-rise living with amenities
+5401,6,4,Madurai,2,10,Furnished,Villa,499.39,Luxury living with premium amenities
+3149,4,4,Ariyalur,1,0,Unfurnished,Independent House,29.54,Standalone house with private space
+3008,4,4,Vellore,1,4,Furnished,Independent House,113.04,Standalone house with private space
+3016,3,3,Dharmapuri,2,4,Unfurnished,Independent House,63.22,Standalone house with private space
+6246,0,0,Theni,0,5,Unfurnished,Plot,47.12,Land for construction or investment
+7153,4,4,Hosur,1,4,Semi-Furnished,Villa,305.07,Luxury living with premium amenities
+932,3,4,Dharmapuri,18,11,Unfurnished,Apartment,13.34,High-rise living with amenities
+8784,0,0,Pudukkottai,0,1,Unfurnished,Plot,119.09,Land for construction or investment
+920,3,3,Salem,15,1,Semi-Furnished,Apartment,33.62,High-rise living with amenities
+2314,0,0,Kancheepuram,0,4,Unfurnished,Plot,74.95,Land for construction or investment
+4474,5,4,Vellore,1,0,Semi-Furnished,Villa,332.26,Luxury living with premium amenities
+6012,0,0,Karur,0,1,Unfurnished,Plot,93.29,Land for construction or investment
+8314,0,0,Udhagamandalam,0,8,Unfurnished,Plot,66.77,Land for construction or investment
+895,3,3,Tiruppur,1,12,Unfurnished,Apartment,35.32,High-rise living with amenities
+6237,0,0,Karaikudi,0,8,Unfurnished,Plot,30.8,Land for construction or investment
+3519,0,0,Karur,0,13,Unfurnished,Plot,52.33,Land for construction or investment
+6831,3,3,Udhagamandalam,2,10,Furnished,Villa,199.41,Luxury living with premium amenities
+3786,4,4,Tiruppur,2,21,Unfurnished,Independent House,78.96,Standalone house with private space
+2687,2,3,Theni,2,0,Unfurnished,Independent House,23.92,Standalone house with private space
+2930,0,0,Perambalur,0,17,Unfurnished,Plot,34.37,Land for construction or investment
+7530,0,0,Theni,0,9,Unfurnished,Plot,51.38,Land for construction or investment
+4885,5,4,Tirupathur,1,2,Unfurnished,Villa,91.21,Luxury living with premium amenities
+3825,4,4,Tiruvannamalai,1,1,Unfurnished,Independent House,80.54,Standalone house with private space
+3003,2,2,Krishnagiri,2,7,Unfurnished,Independent House,32.45,Standalone house with private space
+3031,5,4,Pudukkottai,3,14,Semi-Furnished,Independent House,31.68,Standalone house with private space
+4549,5,4,Perambalur,1,2,Furnished,Villa,113.51,Luxury living with premium amenities
+6434,0,0,Viluppuram,0,0,Unfurnished,Plot,39.64,Land for construction or investment
+1184,1,1,Kallakurichi,23,1,Semi-Furnished,Apartment,15.32,High-rise living with amenities
+3342,4,4,Kallakurichi,2,5,Furnished,Independent House,69.68,Standalone house with private space
+3465,6,4,Viluppuram,2,0,Furnished,Villa,93.4,Luxury living with premium amenities
+7416,0,0,Ramanathapuram,0,5,Unfurnished,Plot,52.89,Land for construction or investment
+7826,0,0,Kumbakonam,0,3,Unfurnished,Plot,105.27,Land for construction or investment
+3077,3,3,Perambalur,3,9,Furnished,Independent House,22.74,Standalone house with private space
+4373,5,4,Theni,2,10,Semi-Furnished,Independent House,78.09,Standalone house with private space
+6755,4,4,Tiruchirappalli,2,2,Furnished,Villa,976.56,Luxury living with premium amenities
+5645,5,4,Viluppuram,1,6,Furnished,Villa,108.38,Luxury living with premium amenities
+7552,0,0,Udhagamandalam,0,1,Unfurnished,Plot,90.92,Land for construction or investment
+3705,5,4,Nagercoil,2,2,Furnished,Independent House,113.43,Standalone house with private space
+2861,0,0,Karur,0,2,Unfurnished,Plot,26.6,Land for construction or investment
+2820,4,4,Krishnagiri,1,3,Unfurnished,Independent House,58.3,Standalone house with private space
+5717,4,4,Tiruchirappalli,1,7,Semi-Furnished,Villa,707.36,Luxury living with premium amenities
+1611,2,3,Thoothukudi,21,9,Furnished,Apartment,72.51,High-rise living with amenities
+3429,0,0,Dindigul,0,14,Unfurnished,Plot,53.39,Land for construction or investment
+3296,4,4,Tirunelveli,1,3,Furnished,Villa,344.55,Luxury living with premium amenities
+5416,0,0,Madurai,0,19,Unfurnished,Plot,262.23,Land for construction or investment
+2398,0,0,Karur,0,5,Unfurnished,Plot,30.71,Land for construction or investment
+2940,5,4,Viluppuram,3,1,Semi-Furnished,Independent House,30.46,Standalone house with private space
+5366,5,4,Hosur,1,1,Furnished,Villa,557.26,Luxury living with premium amenities
+2373,5,4,Dindigul,3,2,Unfurnished,Independent House,38.74,Standalone house with private space
+2958,3,3,Thoothukudi,2,5,Unfurnished,Independent House,92.27,Standalone house with private space
+3636,2,3,Viluppuram,3,0,Unfurnished,Independent House,42.39,Standalone house with private space
+2646,5,4,Tirupathur,3,0,Unfurnished,Independent House,57.07,Standalone house with private space
+2471,3,4,Kumbakonam,1,0,Semi-Furnished,Independent House,81.97,Standalone house with private space
+5339,0,0,Krishnagiri,0,1,Unfurnished,Plot,69.5,Land for construction or investment
+3964,5,4,Tirunelveli,1,2,Unfurnished,Villa,244.26,Luxury living with premium amenities
+1706,4,4,Tiruppur,22,0,Unfurnished,Apartment,57.69,High-rise living with amenities
+5035,3,4,Kallakurichi,1,8,Furnished,Villa,102.81,Luxury living with premium amenities
+4450,0,0,Tirupathur,0,10,Unfurnished,Plot,36.23,Land for construction or investment
+5820,0,0,Thanjavur,0,12,Unfurnished,Plot,82.8,Land for construction or investment
+5331,0,0,Tiruchirappalli,0,8,Unfurnished,Plot,305.63,Land for construction or investment
+5168,0,0,Kancheepuram,0,6,Unfurnished,Plot,179.33,Land for construction or investment
+2646,3,4,Perambalur,1,2,Unfurnished,Independent House,40.04,Standalone house with private space
+4636,0,0,Kumbakonam,0,3,Unfurnished,Plot,52.6,Land for construction or investment
+3484,4,4,Sivaganga,2,3,Semi-Furnished,Villa,64.42,Luxury living with premium amenities
+1537,4,4,Vellore,8,6,Unfurnished,Apartment,23.58,High-rise living with amenities
+1313,1,2,Tiruchirappalli,15,3,Unfurnished,Apartment,83.57,High-rise living with amenities
+1238,3,3,Tiruchirappalli,24,3,Semi-Furnished,Apartment,127.99,High-rise living with amenities
+2914,3,3,Theni,2,3,Unfurnished,Independent House,25.42,Standalone house with private space
+4044,6,4,Kancheepuram,1,1,Furnished,Villa,478.63,Luxury living with premium amenities
+4365,0,0,Theni,0,0,Unfurnished,Plot,41.02,Land for construction or investment
+2051,3,4,Krishnagiri,3,1,Unfurnished,Independent House,31.52,Standalone house with private space
+4530,0,0,Ramanathapuram,0,0,Unfurnished,Plot,29.74,Land for construction or investment
+3877,0,0,Tirunelveli,0,11,Unfurnished,Plot,106.0,Land for construction or investment
+4124,2,2,Nagercoil,1,7,Furnished,Independent House,98.81,Standalone house with private space
+5881,5,4,Thanjavur,1,3,Semi-Furnished,Villa,117.1,Luxury living with premium amenities
+5616,0,0,Krishnagiri,0,4,Unfurnished,Plot,39.08,Land for construction or investment
+2425,4,4,Karur,2,6,Unfurnished,Independent House,55.68,Standalone house with private space
+3944,0,0,Krishnagiri,0,1,Unfurnished,Plot,34.38,Land for construction or investment
+5214,0,0,Kumbakonam,0,2,Unfurnished,Plot,91.68,Land for construction or investment
+3617,3,4,Ramanathapuram,1,2,Unfurnished,Independent House,80.2,Standalone house with private space
+4272,5,4,Viluppuram,2,21,Unfurnished,Independent House,51.69,Standalone house with private space
+2067,2,2,Dharmapuri,1,0,Furnished,Independent House,53.95,Standalone house with private space
+3375,3,3,Ramanathapuram,3,0,Unfurnished,Independent House,36.57,Standalone house with private space
+4349,6,4,Tiruchirappalli,1,1,Unfurnished,Villa,640.65,Luxury living with premium amenities
+4512,5,4,Nagercoil,2,1,Furnished,Villa,222.21,Luxury living with premium amenities
+5048,4,4,Erode,2,2,Furnished,Villa,262.21,Luxury living with premium amenities
+4253,0,0,Ariyalur,0,20,Unfurnished,Plot,55.87,Land for construction or investment
+4761,3,3,Tirunelveli,2,17,Semi-Furnished,Villa,202.92,Luxury living with premium amenities
+4092,3,4,Chennai,2,10,Furnished,Villa,804.88,Luxury living with premium amenities
+4634,0,0,Erode,0,0,Unfurnished,Plot,151.05,Land for construction or investment
+3503,2,3,Krishnagiri,3,5,Semi-Furnished,Independent House,29.79,Standalone house with private space
+1178,2,2,Theni,25,4,Furnished,Apartment,30.56,High-rise living with amenities
+3500,3,4,Udhagamandalam,3,1,Furnished,Independent House,75.53,Standalone house with private space
+4506,0,0,Thoothukudi,0,1,Unfurnished,Plot,135.53,Land for construction or investment
+3380,2,3,Sivaganga,3,2,Semi-Furnished,Independent House,81.05,Standalone house with private space
+688,3,4,Theni,16,0,Unfurnished,Apartment,10.7,High-rise living with amenities
+5048,6,4,Kancheepuram,2,4,Furnished,Villa,418.2,Luxury living with premium amenities
+3425,3,4,Tiruppur,2,0,Unfurnished,Independent House,89.98,Standalone house with private space
+1892,4,4,Tenkasi,1,3,Unfurnished,Independent House,27.22,Standalone house with private space
+2565,2,2,Kallakurichi,2,2,Semi-Furnished,Independent House,47.94,Standalone house with private space
+1163,4,4,Perambalur,25,0,Unfurnished,Apartment,23.28,High-rise living with amenities
+7009,0,0,Tiruvannamalai,0,1,Unfurnished,Plot,42.35,Land for construction or investment
+4423,3,3,Nagercoil,2,5,Semi-Furnished,Villa,102.8,Luxury living with premium amenities
+3353,3,4,Ariyalur,3,3,Semi-Furnished,Independent House,45.78,Standalone house with private space
+7662,0,0,Chennai,0,2,Unfurnished,Plot,607.33,Land for construction or investment
+3384,3,4,Tenkasi,2,8,Semi-Furnished,Independent House,63.42,Standalone house with private space
+5195,0,0,Kancheepuram,0,16,Unfurnished,Plot,156.16,Land for construction or investment
+3247,4,4,Tiruvannamalai,2,13,Unfurnished,Independent House,47.42,Standalone house with private space
+4396,3,4,Kancheepuram,1,0,Furnished,Villa,292.64,Luxury living with premium amenities
+5629,0,0,Ramanathapuram,0,4,Unfurnished,Plot,38.59,Land for construction or investment
+5266,0,0,Sivaganga,0,9,Unfurnished,Plot,52.34,Land for construction or investment
+6006,0,0,Kallakurichi,0,1,Unfurnished,Plot,68.89,Land for construction or investment
+1033,2,3,Tirunelveli,6,0,Semi-Furnished,Apartment,23.06,High-rise living with amenities
+6091,0,0,Pudukkottai,0,5,Unfurnished,Plot,48.47,Land for construction or investment
+2719,3,4,Karaikudi,2,3,Unfurnished,Independent House,62.12,Standalone house with private space
+3580,2,3,Kallakurichi,1,2,Unfurnished,Independent House,71.14,Standalone house with private space
+2782,4,4,Tiruppur,1,8,Semi-Furnished,Independent House,81.81,Standalone house with private space
+1641,4,4,Tenkasi,3,3,Unfurnished,Independent House,37.19,Standalone house with private space
+3987,0,0,Hosur,0,1,Unfurnished,Plot,102.12,Land for construction or investment
+5527,0,0,Sivaganga,0,1,Unfurnished,Plot,52.39,Land for construction or investment
+4117,3,4,Sivaganga,3,11,Semi-Furnished,Independent House,20.25,Standalone house with private space
+6744,0,0,Nagercoil,0,11,Unfurnished,Plot,105.05,Land for construction or investment
+1525,5,4,Ariyalur,2,4,Semi-Furnished,Independent House,24.99,Standalone house with private space
+3282,0,0,Theni,0,0,Unfurnished,Plot,30.12,Land for construction or investment
+7215,0,0,Kancheepuram,0,7,Unfurnished,Plot,205.04,Land for construction or investment
+3421,4,4,Theni,1,11,Unfurnished,Independent House,26.75,Standalone house with private space
+7270,6,4,Thoothukudi,2,7,Furnished,Villa,552.84,Luxury living with premium amenities
+4540,6,4,Kancheepuram,1,1,Semi-Furnished,Villa,435.76,Luxury living with premium amenities
+4225,0,0,Nagapattinam,0,6,Unfurnished,Plot,61.25,Land for construction or investment
+5607,0,0,Kallakurichi,0,7,Unfurnished,Plot,47.09,Land for construction or investment
+2681,2,2,Dharmapuri,2,10,Unfurnished,Independent House,22.7,Standalone house with private space
+7056,0,0,Tirupathur,0,0,Unfurnished,Plot,30.53,Land for construction or investment
+4489,3,4,Ariyalur,1,9,Furnished,Villa,57.71,Luxury living with premium amenities
+2820,2,3,Tiruvannamalai,2,7,Unfurnished,Independent House,59.51,Standalone house with private space
+4031,0,0,Vellore,0,0,Unfurnished,Plot,115.98,Land for construction or investment
+3504,3,3,Sivaganga,1,6,Furnished,Independent House,63.08,Standalone house with private space
+2385,4,4,Hosur,3,5,Unfurnished,Independent House,138.15,Standalone house with private space
+1267,4,4,Erode,9,1,Furnished,Apartment,33.41,High-rise living with amenities
+4251,4,4,Tiruvannamalai,3,2,Unfurnished,Independent House,43.03,Standalone house with private space
+1814,2,2,Ramanathapuram,2,3,Semi-Furnished,Independent House,24.69,Standalone house with private space
+6496,6,4,Ariyalur,1,14,Furnished,Villa,171.18,Luxury living with premium amenities
+5919,0,0,Tirupathur,0,3,Unfurnished,Plot,68.73,Land for construction or investment
+3811,0,0,Sivaganga,0,4,Unfurnished,Plot,44.98,Land for construction or investment
+5109,6,4,Thoothukudi,1,5,Unfurnished,Villa,318.35,Luxury living with premium amenities
+1355,2,3,Coimbatore,15,12,Unfurnished,Apartment,146.86,High-rise living with amenities
+4314,0,0,Thoothukudi,0,4,Unfurnished,Plot,132.19,Land for construction or investment
+3314,4,4,Ariyalur,1,4,Unfurnished,Independent House,36.46,Standalone house with private space
+4062,2,2,Kumbakonam,1,13,Unfurnished,Independent House,29.47,Standalone house with private space
+1005,3,3,Tenkasi,14,12,Semi-Furnished,Apartment,10.63,High-rise living with amenities
+4010,3,3,Tirunelveli,2,20,Semi-Furnished,Villa,126.42,Luxury living with premium amenities
+4874,4,4,Thoothukudi,1,9,Furnished,Villa,185.42,Luxury living with premium amenities
+5583,0,0,Thanjavur,0,4,Unfurnished,Plot,71.52,Land for construction or investment
+1460,1,1,Thanjavur,25,2,Unfurnished,Apartment,28.2,High-rise living with amenities
+2894,3,3,Sivaganga,2,8,Semi-Furnished,Independent House,28.55,Standalone house with private space
+4859,0,0,Karur,0,0,Unfurnished,Plot,58.31,Land for construction or investment
+2325,5,4,Kallakurichi,3,3,Unfurnished,Independent House,52.84,Standalone house with private space
+1896,3,4,Dharmapuri,3,12,Semi-Furnished,Independent House,29.62,Standalone house with private space
+3565,0,0,Ariyalur,0,6,Unfurnished,Plot,43.19,Land for construction or investment
+3557,0,0,Kancheepuram,0,3,Unfurnished,Plot,48.45,Land for construction or investment
+5110,0,0,Madurai,0,0,Unfurnished,Plot,387.62,Land for construction or investment
+1997,5,4,Ramanathapuram,3,0,Semi-Furnished,Independent House,39.46,Standalone house with private space
+385,2,2,Udhagamandalam,18,12,Semi-Furnished,Apartment,6.54,High-rise living with amenities
+2963,5,4,Salem,1,2,Unfurnished,Independent House,161.62,Standalone house with private space
+1673,2,2,Tiruchirappalli,1,0,Semi-Furnished,Apartment,181.5,High-rise living with amenities
+6126,5,4,Nagapattinam,2,5,Semi-Furnished,Villa,191.46,Luxury living with premium amenities
+5096,0,0,Vellore,0,0,Unfurnished,Plot,106.59,Land for construction or investment
+3840,0,0,Karaikudi,0,28,Unfurnished,Plot,37.21,Land for construction or investment
+4715,4,4,Hosur,3,0,Semi-Furnished,Independent House,144.51,Standalone house with private space
+1166,1,1,Chennai,2,6,Semi-Furnished,Apartment,111.22,High-rise living with amenities
+5198,6,4,Madurai,2,1,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+4855,3,3,Salem,1,1,Semi-Furnished,Villa,313.21,Luxury living with premium amenities
+1140,4,4,Pudukkottai,25,4,Furnished,Apartment,14.44,High-rise living with amenities
+996,3,4,Chennai,24,0,Semi-Furnished,Apartment,129.05,High-rise living with amenities
+5117,0,0,Dharmapuri,0,3,Unfurnished,Plot,55.08,Land for construction or investment
+1576,4,4,Tiruppur,8,2,Semi-Furnished,Apartment,66.76,High-rise living with amenities
+7369,0,0,Chennai,0,0,Unfurnished,Plot,568.24,Land for construction or investment
+562,2,3,Udhagamandalam,16,1,Furnished,Apartment,17.53,High-rise living with amenities
+751,2,3,Nagercoil,23,5,Furnished,Apartment,13.69,High-rise living with amenities
+4222,6,4,Erode,1,2,Furnished,Villa,404.8,Luxury living with premium amenities
+6903,0,0,Karaikudi,0,0,Unfurnished,Plot,89.57,Land for construction or investment
+3847,3,3,Nagercoil,3,1,Unfurnished,Independent House,38.34,Standalone house with private space
+3481,4,4,Theni,2,0,Unfurnished,Independent House,41.57,Standalone house with private space
+3806,0,0,Hosur,0,0,Unfurnished,Plot,104.24,Land for construction or investment
+2650,3,4,Theni,2,5,Semi-Furnished,Independent House,54.52,Standalone house with private space
+1288,4,4,Kancheepuram,18,1,Semi-Furnished,Apartment,37.2,High-rise living with amenities
+1081,1,1,Thoothukudi,5,6,Unfurnished,Apartment,28.44,High-rise living with amenities
+4625,5,4,Tirunelveli,1,9,Furnished,Villa,208.35,Luxury living with premium amenities
+1047,3,3,Thoothukudi,2,5,Furnished,Apartment,22.52,High-rise living with amenities
+7238,0,0,Sivaganga,0,1,Unfurnished,Plot,53.62,Land for construction or investment
+3395,3,4,Nagapattinam,2,0,Semi-Furnished,Independent House,36.45,Standalone house with private space
+5035,0,0,Tiruvannamalai,0,0,Unfurnished,Plot,51.16,Land for construction or investment
+3217,5,4,Nagercoil,3,2,Furnished,Independent House,79.64,Standalone house with private space
+3623,0,0,Coimbatore,0,11,Unfurnished,Plot,327.44,Land for construction or investment
+2651,4,4,Kallakurichi,1,1,Unfurnished,Independent House,27.87,Standalone house with private space
+1447,4,4,Nagercoil,25,2,Semi-Furnished,Apartment,15.72,High-rise living with amenities
+3165,0,0,Tiruvannamalai,0,4,Unfurnished,Plot,46.97,Land for construction or investment
+6409,0,0,Kumbakonam,0,2,Unfurnished,Plot,109.66,Land for construction or investment
+1612,4,4,Kancheepuram,3,1,Unfurnished,Independent House,89.27,Standalone house with private space
+6696,4,4,Tiruppur,2,14,Semi-Furnished,Villa,159.1,Luxury living with premium amenities
+995,4,4,Kumbakonam,11,10,Furnished,Apartment,9.61,High-rise living with amenities
+6098,0,0,Kancheepuram,0,3,Unfurnished,Plot,103.61,Land for construction or investment
+5671,0,0,Tiruppur,0,2,Unfurnished,Plot,128.33,Land for construction or investment
+5725,0,0,Pudukkottai,0,0,Unfurnished,Plot,28.94,Land for construction or investment
+5961,0,0,Sivaganga,0,5,Unfurnished,Plot,34.75,Land for construction or investment
+1859,3,4,Nagapattinam,2,1,Semi-Furnished,Independent House,23.31,Standalone house with private space
+5756,0,0,Chennai,0,20,Unfurnished,Plot,622.74,Land for construction or investment
+4816,4,4,Kancheepuram,2,3,Semi-Furnished,Villa,380.8,Luxury living with premium amenities
+2640,2,3,Theni,2,0,Unfurnished,Independent House,32.16,Standalone house with private space
+2481,2,2,Nagapattinam,1,12,Unfurnished,Independent House,43.53,Standalone house with private space
+5195,6,4,Ramanathapuram,2,1,Semi-Furnished,Villa,145.04,Luxury living with premium amenities
+2347,2,2,Kumbakonam,2,4,Unfurnished,Independent House,27.66,Standalone house with private space
+3686,5,4,Viluppuram,3,1,Unfurnished,Independent House,99.92,Standalone house with private space
+6208,0,0,Viluppuram,0,0,Unfurnished,Plot,56.51,Land for construction or investment
+3170,2,3,Sivaganga,1,4,Furnished,Independent House,49.26,Standalone house with private space
+6974,0,0,Karaikudi,0,5,Unfurnished,Plot,34.14,Land for construction or investment
+1772,4,4,Dharmapuri,2,3,Unfurnished,Independent House,39.12,Standalone house with private space
+2146,2,2,Krishnagiri,1,0,Semi-Furnished,Independent House,66.46,Standalone house with private space
+3345,5,4,Vellore,2,0,Furnished,Independent House,126.31,Standalone house with private space
+2516,5,4,Perambalur,1,4,Semi-Furnished,Independent House,27.15,Standalone house with private space
+4582,0,0,Kumbakonam,0,1,Unfurnished,Plot,59.21,Land for construction or investment
+3390,0,0,Nagapattinam,0,2,Unfurnished,Plot,36.53,Land for construction or investment
+4036,0,0,Perambalur,0,4,Unfurnished,Plot,47.02,Land for construction or investment
+6053,3,4,Tiruvannamalai,1,3,Furnished,Villa,301.4,Luxury living with premium amenities
+1289,4,4,Tiruppur,6,6,Furnished,Apartment,58.36,High-rise living with amenities
+1202,4,4,Sivaganga,21,1,Unfurnished,Apartment,15.81,High-rise living with amenities
+986,4,4,Salem,9,3,Semi-Furnished,Apartment,46.94,High-rise living with amenities
+3081,3,3,Ramanathapuram,3,4,Semi-Furnished,Independent House,73.32,Standalone house with private space
+6149,3,4,Erode,2,0,Furnished,Villa,348.78,Luxury living with premium amenities
+950,3,4,Krishnagiri,5,0,Semi-Furnished,Apartment,18.7,High-rise living with amenities
+5447,0,0,Pudukkottai,0,5,Unfurnished,Plot,23.95,Land for construction or investment
+8156,0,0,Nagercoil,0,2,Unfurnished,Plot,120.72,Land for construction or investment
+6561,0,0,Dharmapuri,0,8,Unfurnished,Plot,40.84,Land for construction or investment
+4656,0,0,Tenkasi,0,5,Unfurnished,Plot,41.51,Land for construction or investment
+3414,5,4,Dindigul,3,2,Furnished,Independent House,119.54,Standalone house with private space
+705,4,4,Hosur,25,0,Furnished,Apartment,39.64,High-rise living with amenities
+5388,0,0,Dindigul,0,1,Unfurnished,Plot,45.76,Land for construction or investment
+6431,0,0,Ariyalur,0,3,Unfurnished,Plot,52.75,Land for construction or investment
+5380,4,4,Vellore,2,8,Furnished,Villa,236.81,Luxury living with premium amenities
+3407,4,4,Nagapattinam,2,5,Unfurnished,Independent House,24.9,Standalone house with private space
+6750,0,0,Thanjavur,0,1,Unfurnished,Plot,54.5,Land for construction or investment
+5459,3,4,Coimbatore,1,3,Furnished,Villa,1000.0,Luxury living with premium amenities
+6144,0,0,Karaikudi,0,0,Unfurnished,Plot,77.09,Land for construction or investment
+5811,0,0,Perambalur,0,4,Unfurnished,Plot,50.54,Land for construction or investment
+3878,0,0,Pudukkottai,0,12,Unfurnished,Plot,47.66,Land for construction or investment
+7079,0,0,Ariyalur,0,17,Unfurnished,Plot,29.95,Land for construction or investment
+5440,0,0,Nagercoil,0,9,Unfurnished,Plot,83.64,Land for construction or investment
+3454,3,3,Udhagamandalam,3,9,Semi-Furnished,Independent House,47.57,Standalone house with private space
+5938,5,4,Coimbatore,2,0,Furnished,Villa,1000.0,Luxury living with premium amenities
+2655,3,4,Dindigul,3,4,Unfurnished,Independent House,36.42,Standalone house with private space
+2710,5,4,Kancheepuram,3,0,Unfurnished,Independent House,161.22,Standalone house with private space
+5036,0,0,Kancheepuram,0,5,Unfurnished,Plot,86.59,Land for construction or investment
+3837,4,4,Udhagamandalam,2,0,Semi-Furnished,Independent House,78.3,Standalone house with private space
+4105,3,4,Tiruchirappalli,1,1,Furnished,Villa,1000.0,Luxury living with premium amenities
+3964,3,3,Udhagamandalam,1,1,Unfurnished,Independent House,139.43,Standalone house with private space
+3131,3,3,Tirupathur,2,4,Unfurnished,Independent House,65.89,Standalone house with private space
+1225,3,3,Tiruchirappalli,25,1,Semi-Furnished,Apartment,116.53,High-rise living with amenities
+1402,4,4,Tirunelveli,13,0,Semi-Furnished,Apartment,46.17,High-rise living with amenities
+5623,0,0,Dindigul,0,13,Unfurnished,Plot,90.67,Land for construction or investment
+6065,4,4,Coimbatore,2,8,Semi-Furnished,Villa,632.71,Luxury living with premium amenities
+2655,2,3,Udhagamandalam,2,3,Semi-Furnished,Independent House,59.34,Standalone house with private space
+7614,0,0,Sivaganga,0,4,Unfurnished,Plot,95.93,Land for construction or investment
+2702,5,4,Dindigul,1,2,Unfurnished,Independent House,81.19,Standalone house with private space
+6453,4,4,Coimbatore,2,6,Furnished,Villa,1000.0,Luxury living with premium amenities
+4869,0,0,Karaikudi,0,2,Unfurnished,Plot,21.56,Land for construction or investment
+1070,1,2,Coimbatore,15,1,Semi-Furnished,Apartment,124.99,High-rise living with amenities
+2330,2,3,Tiruppur,2,0,Semi-Furnished,Independent House,115.97,Standalone house with private space
+2488,2,2,Thoothukudi,2,0,Unfurnished,Independent House,54.43,Standalone house with private space
+5447,0,0,Dindigul,0,2,Unfurnished,Plot,55.46,Land for construction or investment
+5851,0,0,Dharmapuri,0,5,Unfurnished,Plot,23.49,Land for construction or investment
+6976,0,0,Vellore,0,14,Unfurnished,Plot,92.42,Land for construction or investment
+5179,0,0,Erode,0,3,Unfurnished,Plot,163.3,Land for construction or investment
+831,2,2,Tiruchirappalli,10,23,Semi-Furnished,Apartment,50.36,High-rise living with amenities
+1258,1,1,Vellore,5,1,Semi-Furnished,Apartment,28.27,High-rise living with amenities
+5749,0,0,Tenkasi,0,4,Unfurnished,Plot,30.09,Land for construction or investment
+1289,4,4,Kancheepuram,9,3,Furnished,Apartment,64.6,High-rise living with amenities
+4543,0,0,Ramanathapuram,0,1,Unfurnished,Plot,49.25,Land for construction or investment
+999,4,4,Hosur,6,1,Semi-Furnished,Apartment,50.7,High-rise living with amenities
+2575,5,4,Thoothukudi,2,0,Semi-Furnished,Independent House,63.17,Standalone house with private space
+6189,4,4,Chennai,1,17,Furnished,Villa,1000.0,Luxury living with premium amenities
+3947,2,2,Perambalur,3,5,Furnished,Independent House,66.64,Standalone house with private space
+4643,0,0,Dharmapuri,0,0,Unfurnished,Plot,33.88,Land for construction or investment
+993,2,3,Nagercoil,13,1,Furnished,Apartment,9.67,High-rise living with amenities
+1329,4,4,Tenkasi,11,3,Unfurnished,Apartment,17.65,High-rise living with amenities
+4031,2,2,Erode,1,0,Semi-Furnished,Independent House,255.99,Standalone house with private space
+8193,0,0,Kallakurichi,0,10,Unfurnished,Plot,54.59,Land for construction or investment
+4580,0,0,Kumbakonam,0,10,Unfurnished,Plot,59.26,Land for construction or investment
+4918,0,0,Ariyalur,0,15,Unfurnished,Plot,46.14,Land for construction or investment
+5928,0,0,Nagapattinam,0,5,Unfurnished,Plot,44.61,Land for construction or investment
+3222,5,4,Hosur,2,4,Semi-Furnished,Independent House,105.18,Standalone house with private space
+2882,3,4,Pudukkottai,1,2,Semi-Furnished,Independent House,23.5,Standalone house with private space
+4302,0,0,Vellore,0,1,Unfurnished,Plot,105.06,Land for construction or investment
+1140,1,2,Dharmapuri,19,0,Semi-Furnished,Apartment,18.88,High-rise living with amenities
+6794,4,4,Kancheepuram,1,1,Semi-Furnished,Villa,562.29,Luxury living with premium amenities
+4723,0,0,Kallakurichi,0,9,Unfurnished,Plot,65.2,Land for construction or investment
+3149,4,4,Nagercoil,2,3,Furnished,Independent House,41.66,Standalone house with private space
+4684,4,4,Kallakurichi,1,8,Unfurnished,Independent House,76.97,Standalone house with private space
+4703,0,0,Thoothukudi,0,2,Unfurnished,Plot,121.35,Land for construction or investment
+6522,0,0,Vellore,0,1,Unfurnished,Plot,219.62,Land for construction or investment
+8270,0,0,Karur,0,10,Unfurnished,Plot,80.73,Land for construction or investment
+1317,1,1,Tiruppur,9,9,Semi-Furnished,Apartment,25.56,High-rise living with amenities
+3739,2,3,Karaikudi,1,10,Semi-Furnished,Independent House,27.62,Standalone house with private space
+5820,4,4,Erode,1,5,Furnished,Villa,508.27,Luxury living with premium amenities
+6260,0,0,Tiruchirappalli,0,5,Unfurnished,Plot,515.11,Land for construction or investment
+1541,3,3,Tiruchirappalli,20,0,Furnished,Apartment,227.98,High-rise living with amenities
+6473,0,0,Kumbakonam,0,10,Unfurnished,Plot,79.36,Land for construction or investment
+2888,3,3,Dindigul,1,2,Furnished,Independent House,86.2,Standalone house with private space
+3097,4,4,Madurai,1,6,Semi-Furnished,Independent House,251.91,Standalone house with private space
+1254,3,3,Tiruppur,25,8,Furnished,Apartment,51.56,High-rise living with amenities
+4909,0,0,Dharmapuri,0,3,Unfurnished,Plot,59.32,Land for construction or investment
+5191,4,4,Kancheepuram,2,4,Unfurnished,Villa,210.39,Luxury living with premium amenities
+3030,4,4,Viluppuram,3,1,Semi-Furnished,Independent House,91.58,Standalone house with private space
+1332,3,4,Chennai,8,7,Furnished,Apartment,196.0,High-rise living with amenities
+7163,5,4,Madurai,1,0,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+5249,6,4,Ariyalur,1,16,Semi-Furnished,Villa,100.65,Luxury living with premium amenities
+7866,0,0,Tirunelveli,0,2,Unfurnished,Plot,239.96,Land for construction or investment
+3405,3,4,Salem,1,0,Unfurnished,Independent House,210.25,Standalone house with private space
+5779,0,0,Sivaganga,0,13,Unfurnished,Plot,29.32,Land for construction or investment
+1023,1,1,Viluppuram,6,1,Semi-Furnished,Apartment,16.46,High-rise living with amenities
+5791,0,0,Kumbakonam,0,6,Unfurnished,Plot,75.15,Land for construction or investment
+1187,1,1,Coimbatore,21,2,Semi-Furnished,Apartment,77.04,High-rise living with amenities
+4299,3,4,Madurai,1,4,Semi-Furnished,Villa,910.52,Luxury living with premium amenities
+4661,0,0,Karur,0,7,Unfurnished,Plot,61.49,Land for construction or investment
+5377,4,4,Hosur,2,0,Furnished,Villa,290.47,Luxury living with premium amenities
+7848,0,0,Ariyalur,0,5,Unfurnished,Plot,67.69,Land for construction or investment
+4934,6,4,Chennai,2,2,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+2034,3,3,Thanjavur,1,0,Unfurnished,Independent House,52.2,Standalone house with private space
+2801,3,4,Kancheepuram,1,7,Semi-Furnished,Villa,89.59,Luxury living with premium amenities
+3968,0,0,Dharmapuri,0,0,Unfurnished,Plot,41.69,Land for construction or investment
+6562,0,0,Salem,0,5,Unfurnished,Plot,141.34,Land for construction or investment
+3719,5,4,Tiruppur,2,15,Semi-Furnished,Villa,150.66,Luxury living with premium amenities
+3581,4,4,Sivaganga,3,0,Semi-Furnished,Independent House,85.24,Standalone house with private space
+6475,0,0,Nagapattinam,0,2,Unfurnished,Plot,38.89,Land for construction or investment
+5351,0,0,Nagercoil,0,5,Unfurnished,Plot,40.5,Land for construction or investment
+3474,3,3,Salem,2,20,Furnished,Villa,109.19,Luxury living with premium amenities
+4308,6,4,Karaikudi,2,2,Semi-Furnished,Villa,183.76,Luxury living with premium amenities
+2839,2,3,Karur,2,1,Semi-Furnished,Independent House,70.42,Standalone house with private space
+6028,0,0,Hosur,0,0,Unfurnished,Plot,112.42,Land for construction or investment
+3748,6,4,Tiruppur,1,9,Semi-Furnished,Villa,186.48,Luxury living with premium amenities
+3962,3,4,Ariyalur,2,3,Semi-Furnished,Independent House,52.84,Standalone house with private space
+1247,3,4,Theni,19,7,Semi-Furnished,Apartment,11.1,High-rise living with amenities
+6185,0,0,Ariyalur,0,9,Unfurnished,Plot,49.84,Land for construction or investment
+3428,4,4,Pudukkottai,2,0,Furnished,Independent House,31.04,Standalone house with private space
+3886,2,3,Tenkasi,1,0,Unfurnished,Independent House,38.53,Standalone house with private space
+5196,6,4,Vellore,1,7,Furnished,Villa,296.7,Luxury living with premium amenities
+5709,6,4,Hosur,1,3,Unfurnished,Villa,348.0,Luxury living with premium amenities
+958,2,2,Kallakurichi,6,1,Unfurnished,Apartment,7.89,High-rise living with amenities
+8201,0,0,Coimbatore,0,3,Unfurnished,Plot,436.94,Land for construction or investment
+5692,0,0,Krishnagiri,0,1,Unfurnished,Plot,49.55,Land for construction or investment
+4318,5,4,Kancheepuram,2,7,Furnished,Villa,301.39,Luxury living with premium amenities
+2702,2,2,Perambalur,1,0,Semi-Furnished,Independent House,68.93,Standalone house with private space
+3110,4,4,Tiruppur,1,0,Furnished,Villa,257.78,Luxury living with premium amenities
+2698,3,3,Tirunelveli,3,4,Semi-Furnished,Independent House,110.9,Standalone house with private space
+2576,6,4,Madurai,2,1,Furnished,Villa,489.09,Luxury living with premium amenities
+3523,4,4,Erode,1,7,Furnished,Independent House,86.57,Standalone house with private space
+3283,2,2,Ramanathapuram,3,0,Semi-Furnished,Independent House,59.47,Standalone house with private space
+4049,0,0,Thanjavur,0,1,Unfurnished,Plot,23.95,Land for construction or investment
+2968,5,4,Karaikudi,3,21,Unfurnished,Independent House,39.62,Standalone house with private space
+4996,6,4,Ramanathapuram,2,4,Furnished,Villa,153.05,Luxury living with premium amenities
+3762,0,0,Nagapattinam,0,6,Unfurnished,Plot,53.28,Land for construction or investment
+4779,4,4,Kumbakonam,1,1,Furnished,Villa,243.86,Luxury living with premium amenities
+1157,1,1,Tiruchirappalli,5,3,Semi-Furnished,Apartment,106.29,High-rise living with amenities
+2835,2,2,Karaikudi,3,0,Unfurnished,Independent House,82.53,Standalone house with private space
+4477,0,0,Karur,0,0,Unfurnished,Plot,66.9,Land for construction or investment
+866,3,3,Tenkasi,2,4,Semi-Furnished,Apartment,12.69,High-rise living with amenities
+4718,5,4,Hosur,1,5,Furnished,Villa,192.8,Luxury living with premium amenities
+2619,5,4,Pudukkottai,3,0,Unfurnished,Independent House,18.82,Standalone house with private space
+5572,5,4,Tirunelveli,2,0,Semi-Furnished,Villa,543.84,Luxury living with premium amenities
+7599,0,0,Pudukkottai,0,0,Unfurnished,Plot,74.55,Land for construction or investment
+3616,2,3,Kallakurichi,3,13,Furnished,Independent House,56.8,Standalone house with private space
+5589,0,0,Perambalur,0,6,Unfurnished,Plot,75.35,Land for construction or investment
+4529,0,0,Tirupathur,0,10,Unfurnished,Plot,27.45,Land for construction or investment
+6842,0,0,Kumbakonam,0,2,Unfurnished,Plot,67.6,Land for construction or investment
+5635,5,4,Chennai,2,8,Unfurnished,Villa,1000.0,Luxury living with premium amenities
+6317,4,4,Salem,2,3,Semi-Furnished,Villa,562.9,Luxury living with premium amenities
+5197,4,4,Dindigul,1,5,Furnished,Villa,112.27,Luxury living with premium amenities
+8103,0,0,Tiruvannamalai,0,0,Unfurnished,Plot,48.7,Land for construction or investment
+5796,0,0,Dharmapuri,0,0,Unfurnished,Plot,45.42,Land for construction or investment
+4348,5,4,Nagercoil,1,10,Furnished,Villa,70.81,Luxury living with premium amenities
+4516,3,4,Sivaganga,2,1,Furnished,Villa,164.26,Luxury living with premium amenities
+5522,6,4,Vellore,1,5,Unfurnished,Villa,206.76,Luxury living with premium amenities
+2617,4,4,Theni,3,3,Unfurnished,Independent House,34.96,Standalone house with private space
+4151,5,4,Viluppuram,1,1,Semi-Furnished,Independent House,93.58,Standalone house with private space
+3290,3,3,Pudukkottai,3,28,Semi-Furnished,Independent House,37.78,Standalone house with private space
+5038,6,4,Tiruvannamalai,1,1,Furnished,Villa,213.17,Luxury living with premium amenities
+1184,4,4,Chennai,21,5,Semi-Furnished,Apartment,181.48,High-rise living with amenities
+2828,2,3,Udhagamandalam,1,10,Semi-Furnished,Independent House,26.22,Standalone house with private space
+2997,0,0,Krishnagiri,0,6,Unfurnished,Plot,24.52,Land for construction or investment
+2677,5,4,Karaikudi,2,2,Furnished,Independent House,84.54,Standalone house with private space
+7860,0,0,Kancheepuram,0,2,Unfurnished,Plot,231.8,Land for construction or investment
+5836,0,0,Tenkasi,0,2,Unfurnished,Plot,58.63,Land for construction or investment
+6047,5,4,Hosur,2,6,Furnished,Villa,229.62,Luxury living with premium amenities
+3719,4,4,Kumbakonam,3,11,Semi-Furnished,Independent House,44.64,Standalone house with private space
+5442,0,0,Ariyalur,0,2,Unfurnished,Plot,26.74,Land for construction or investment
+6478,0,0,Tiruvannamalai,0,12,Unfurnished,Plot,54.79,Land for construction or investment
+3423,3,4,Krishnagiri,1,1,Semi-Furnished,Villa,104.29,Luxury living with premium amenities
+3984,3,4,Perambalur,2,6,Semi-Furnished,Independent House,34.44,Standalone house with private space
+1541,3,4,Coimbatore,16,0,Semi-Furnished,Apartment,262.7,High-rise living with amenities
+3329,3,4,Tenkasi,3,0,Semi-Furnished,Independent House,86.64,Standalone house with private space
+5891,0,0,Udhagamandalam,0,1,Unfurnished,Plot,97.41,Land for construction or investment
+2982,3,4,Ariyalur,1,1,Unfurnished,Independent House,64.63,Standalone house with private space
+3781,2,3,Nagapattinam,2,10,Unfurnished,Independent House,69.76,Standalone house with private space
+6657,0,0,Kumbakonam,0,2,Unfurnished,Plot,109.06,Land for construction or investment
+1100,5,4,Tiruvannamalai,1,4,Unfurnished,Independent House,15.66,Standalone house with private space
+2758,4,4,Nagercoil,1,17,Furnished,Independent House,26.3,Standalone house with private space
+3820,0,0,Tirupathur,0,1,Unfurnished,Plot,31.92,Land for construction or investment
+783,1,1,Tiruppur,4,7,Unfurnished,Apartment,14.13,High-rise living with amenities
+1478,2,2,Chennai,16,0,Unfurnished,Apartment,172.54,High-rise living with amenities
+5429,0,0,Dharmapuri,0,1,Unfurnished,Plot,20.97,Land for construction or investment
+1285,4,4,Tiruppur,18,0,Semi-Furnished,Apartment,35.54,High-rise living with amenities
+5615,0,0,Perambalur,0,2,Unfurnished,Plot,60.36,Land for construction or investment
+2144,2,2,Tenkasi,2,8,Semi-Furnished,Independent House,17.32,Standalone house with private space
+3443,5,4,Thanjavur,1,4,Furnished,Villa,56.75,Luxury living with premium amenities
+2714,4,4,Vellore,2,6,Furnished,Independent House,147.51,Standalone house with private space
+2767,5,4,Vellore,1,0,Unfurnished,Independent House,76.19,Standalone house with private space
+1051,1,2,Tiruvannamalai,23,6,Semi-Furnished,Apartment,11.85,High-rise living with amenities
+2785,4,4,Hosur,1,9,Unfurnished,Independent House,64.98,Standalone house with private space
+1738,2,3,Erode,18,8,Semi-Furnished,Apartment,68.53,High-rise living with amenities
+7045,0,0,Tenkasi,0,1,Unfurnished,Plot,52.16,Land for construction or investment
+3159,5,4,Madurai,3,0,Semi-Furnished,Independent House,258.82,Standalone house with private space
+2952,5,4,Nagapattinam,3,3,Furnished,Independent House,55.72,Standalone house with private space
+2975,4,4,Tiruppur,2,13,Unfurnished,Independent House,99.75,Standalone house with private space
+6598,0,0,Kancheepuram,0,1,Unfurnished,Plot,128.27,Land for construction or investment
+2946,5,4,Perambalur,3,3,Unfurnished,Independent House,35.72,Standalone house with private space
+5916,3,3,Erode,1,3,Semi-Furnished,Villa,172.48,Luxury living with premium amenities
+1248,4,4,Dindigul,17,3,Semi-Furnished,Apartment,22.77,High-rise living with amenities
+8632,0,0,Kumbakonam,0,0,Unfurnished,Plot,152.4,Land for construction or investment
+2906,2,3,Tirunelveli,3,0,Semi-Furnished,Independent House,193.02,Standalone house with private space
+6108,5,4,Tiruchirappalli,1,1,Furnished,Villa,646.05,Luxury living with premium amenities
+855,2,3,Erode,7,5,Unfurnished,Apartment,28.89,High-rise living with amenities
+4376,6,4,Kancheepuram,2,10,Furnished,Villa,336.03,Luxury living with premium amenities
+1692,2,3,Erode,17,0,Semi-Furnished,Apartment,43.11,High-rise living with amenities
+6805,0,0,Tenkasi,0,14,Unfurnished,Plot,111.76,Land for construction or investment
+6243,0,0,Ramanathapuram,0,5,Unfurnished,Plot,44.9,Land for construction or investment
+4602,4,4,Thanjavur,2,10,Semi-Furnished,Independent House,72.35,Standalone house with private space
+5413,0,0,Karur,0,4,Unfurnished,Plot,41.59,Land for construction or investment
+3737,4,4,Kumbakonam,3,1,Furnished,Independent House,134.47,Standalone house with private space
+1486,4,4,Tiruppur,5,5,Unfurnished,Apartment,40.08,High-rise living with amenities
+4088,4,4,Kumbakonam,3,0,Unfurnished,Independent House,125.3,Standalone house with private space
+3780,0,0,Theni,0,5,Unfurnished,Plot,61.08,Land for construction or investment
+4935,5,4,Erode,2,10,Unfurnished,Villa,133.27,Luxury living with premium amenities
+5993,0,0,Nagapattinam,0,7,Unfurnished,Plot,89.29,Land for construction or investment
+7920,0,0,Kumbakonam,0,10,Unfurnished,Plot,95.07,Land for construction or investment
+1278,2,3,Madurai,17,2,Semi-Furnished,Apartment,87.57,High-rise living with amenities
+7284,0,0,Pudukkottai,0,8,Unfurnished,Plot,51.31,Land for construction or investment
+2181,5,4,Thoothukudi,3,7,Unfurnished,Independent House,42.16,Standalone house with private space
+5053,0,0,Thoothukudi,0,8,Unfurnished,Plot,115.22,Land for construction or investment
+7563,0,0,Dindigul,0,0,Unfurnished,Plot,65.73,Land for construction or investment
+1100,4,4,Tirunelveli,12,1,Semi-Furnished,Apartment,33.71,High-rise living with amenities
+5015,4,4,Coimbatore,2,2,Furnished,Villa,1000.0,Luxury living with premium amenities
+4063,4,4,Kumbakonam,3,2,Furnished,Independent House,46.32,Standalone house with private space
+4229,0,0,Tiruppur,0,2,Unfurnished,Plot,110.81,Land for construction or investment
+4361,5,4,Tenkasi,1,1,Semi-Furnished,Villa,113.83,Luxury living with premium amenities
+3515,0,0,Krishnagiri,0,0,Unfurnished,Plot,43.26,Land for construction or investment
+1615,1,2,Madurai,7,4,Semi-Furnished,Apartment,159.73,High-rise living with amenities
+1436,3,4,Chennai,4,3,Unfurnished,Apartment,228.11,High-rise living with amenities
+6972,0,0,Kumbakonam,0,3,Unfurnished,Plot,79.36,Land for construction or investment
+1057,4,4,Tirunelveli,2,3,Unfurnished,Apartment,33.62,High-rise living with amenities
+3415,0,0,Pudukkottai,0,4,Unfurnished,Plot,27.71,Land for construction or investment
+3031,0,0,Tiruvannamalai,0,3,Unfurnished,Plot,39.4,Land for construction or investment
+7576,0,0,Coimbatore,0,8,Unfurnished,Plot,454.32,Land for construction or investment
+1309,4,4,Thoothukudi,14,6,Unfurnished,Apartment,26.33,High-rise living with amenities
+5758,4,4,Viluppuram,1,1,Furnished,Villa,200.44,Luxury living with premium amenities
+3187,3,4,Thoothukudi,1,13,Semi-Furnished,Independent House,98.82,Standalone house with private space
+4246,3,3,Salem,2,3,Furnished,Villa,189.05,Luxury living with premium amenities
+5078,0,0,Theni,0,1,Unfurnished,Plot,42.74,Land for construction or investment
+2340,3,3,Nagercoil,1,8,Unfurnished,Independent House,51.53,Standalone house with private space
+3844,0,0,Nagercoil,0,3,Unfurnished,Plot,26.8,Land for construction or investment
+5918,6,4,Tirunelveli,2,6,Furnished,Villa,372.71,Luxury living with premium amenities
+3429,4,4,Dharmapuri,1,1,Unfurnished,Villa,98.94,Luxury living with premium amenities
+4026,0,0,Nagercoil,0,0,Unfurnished,Plot,76.37,Land for construction or investment
+1086,4,4,Salem,23,5,Semi-Furnished,Apartment,35.18,High-rise living with amenities
+5658,0,0,Pudukkottai,0,6,Unfurnished,Plot,51.72,Land for construction or investment
+2110,5,4,Madurai,1,0,Furnished,Independent House,228.3,Standalone house with private space
+3407,3,3,Madurai,2,16,Furnished,Villa,730.7,Luxury living with premium amenities
+5440,6,4,Karur,1,3,Furnished,Villa,254.32,Luxury living with premium amenities
+1213,1,1,Tenkasi,25,0,Semi-Furnished,Apartment,27.28,High-rise living with amenities
+3909,5,4,Pudukkottai,1,5,Semi-Furnished,Independent House,101.7,Standalone house with private space
+1184,3,3,Tirupathur,23,8,Semi-Furnished,Apartment,7.25,High-rise living with amenities
+1303,4,4,Ariyalur,13,10,Semi-Furnished,Apartment,6.06,High-rise living with amenities
+4447,0,0,Viluppuram,0,4,Unfurnished,Plot,25.87,Land for construction or investment
+2558,4,4,Tiruchirappalli,2,2,Semi-Furnished,Independent House,163.18,Standalone house with private space
+797,3,3,Dindigul,15,7,Semi-Furnished,Apartment,13.98,High-rise living with amenities
+2538,5,4,Dharmapuri,2,1,Semi-Furnished,Independent House,45.63,Standalone house with private space
+5057,0,0,Nagercoil,0,5,Unfurnished,Plot,34.26,Land for construction or investment
+1503,1,2,Madurai,11,0,Furnished,Apartment,97.38,High-rise living with amenities
+913,3,3,Kancheepuram,15,4,Semi-Furnished,Apartment,25.96,High-rise living with amenities
+4430,5,4,Udhagamandalam,2,0,Furnished,Independent House,55.25,Standalone house with private space
+5633,5,4,Vellore,2,1,Furnished,Villa,485.95,Luxury living with premium amenities
+5413,3,4,Erode,2,0,Furnished,Villa,500.04,Luxury living with premium amenities
+5565,0,0,Nagapattinam,0,4,Unfurnished,Plot,61.95,Land for construction or investment
+5279,0,0,Kancheepuram,0,3,Unfurnished,Plot,177.17,Land for construction or investment
+2628,2,2,Coimbatore,3,4,Furnished,Independent House,333.29,Standalone house with private space
+761,2,3,Thanjavur,9,3,Semi-Furnished,Apartment,9.85,High-rise living with amenities
+4294,0,0,Theni,0,2,Unfurnished,Plot,38.14,Land for construction or investment
+6639,4,4,Coimbatore,2,6,Furnished,Villa,1000.0,Luxury living with premium amenities
+5568,6,4,Madurai,2,1,Furnished,Villa,1000.0,Luxury living with premium amenities
+7942,0,0,Ramanathapuram,0,0,Unfurnished,Plot,60.65,Land for construction or investment
+4418,3,3,Theni,2,1,Furnished,Villa,207.9,Luxury living with premium amenities
+2323,2,3,Tiruppur,2,2,Semi-Furnished,Independent House,136.26,Standalone house with private space
+3022,2,3,Perambalur,3,0,Furnished,Independent House,67.69,Standalone house with private space
+2486,3,4,Tirunelveli,2,8,Furnished,Independent House,85.91,Standalone house with private space
+1216,1,1,Kancheepuram,3,10,Semi-Furnished,Apartment,20.15,High-rise living with amenities
+1962,4,4,Kallakurichi,3,5,Furnished,Independent House,24.69,Standalone house with private space
+2509,0,0,Erode,0,2,Unfurnished,Plot,29.48,Land for construction or investment
+1255,1,1,Vellore,11,5,Semi-Furnished,Apartment,21.8,High-rise living with amenities
+1623,3,3,Udhagamandalam,11,3,Unfurnished,Apartment,19.99,High-rise living with amenities
+6128,0,0,Tenkasi,0,0,Unfurnished,Plot,38.8,Land for construction or investment
+1308,3,4,Kallakurichi,9,0,Unfurnished,Apartment,19.48,High-rise living with amenities
+3050,4,4,Tiruvannamalai,3,5,Semi-Furnished,Independent House,30.05,Standalone house with private space
+1197,1,1,Tiruchirappalli,14,0,Semi-Furnished,Apartment,150.51,High-rise living with amenities
+3379,0,0,Tenkasi,0,2,Unfurnished,Plot,21.81,Land for construction or investment
+4396,0,0,Tirunelveli,0,5,Unfurnished,Plot,65.78,Land for construction or investment
+1500,3,4,Tirupathur,16,7,Unfurnished,Apartment,11.56,High-rise living with amenities
+3861,0,0,Karaikudi,0,24,Unfurnished,Plot,58.78,Land for construction or investment
+4683,3,3,Theni,2,13,Semi-Furnished,Villa,107.22,Luxury living with premium amenities
+7319,0,0,Karur,0,3,Unfurnished,Plot,71.07,Land for construction or investment
+3094,2,3,Erode,3,4,Semi-Furnished,Independent House,124.27,Standalone house with private space
+5192,6,4,Tiruvannamalai,1,0,Semi-Furnished,Villa,216.15,Luxury living with premium amenities
+5036,0,0,Sivaganga,0,8,Unfurnished,Plot,31.09,Land for construction or investment
+5708,6,4,Salem,2,0,Semi-Furnished,Villa,240.5,Luxury living with premium amenities
+6935,0,0,Udhagamandalam,0,1,Unfurnished,Plot,105.87,Land for construction or investment
+2476,2,2,Perambalur,1,0,Furnished,Independent House,73.48,Standalone house with private space
+3668,4,4,Chennai,2,13,Semi-Furnished,Villa,652.87,Luxury living with premium amenities
+1775,4,4,Theni,3,2,Furnished,Independent House,28.61,Standalone house with private space
+5507,6,4,Chennai,2,2,Unfurnished,Villa,1000.0,Luxury living with premium amenities
+5388,5,4,Chennai,2,12,Furnished,Villa,845.77,Luxury living with premium amenities
+9239,0,0,Pudukkottai,0,3,Unfurnished,Plot,77.27,Land for construction or investment
+3054,3,4,Kancheepuram,2,2,Furnished,Independent House,113.89,Standalone house with private space
+1121,1,1,Thoothukudi,5,10,Semi-Furnished,Apartment,30.75,High-rise living with amenities
+1225,4,4,Thoothukudi,23,7,Semi-Furnished,Apartment,32.13,High-rise living with amenities
+3214,5,4,Kallakurichi,2,1,Unfurnished,Independent House,38.75,Standalone house with private space
+5237,0,0,Dharmapuri,0,0,Unfurnished,Plot,39.56,Land for construction or investment
+935,1,2,Ariyalur,23,5,Semi-Furnished,Apartment,13.86,High-rise living with amenities
+1157,3,4,Tirunelveli,17,5,Unfurnished,Apartment,45.16,High-rise living with amenities
+5486,0,0,Krishnagiri,0,8,Unfurnished,Plot,61.27,Land for construction or investment
+5462,0,0,Tiruchirappalli,0,4,Unfurnished,Plot,338.62,Land for construction or investment
+3545,4,4,Viluppuram,1,7,Unfurnished,Independent House,79.61,Standalone house with private space
+1152,4,4,Karaikudi,19,2,Unfurnished,Apartment,27.98,High-rise living with amenities
+778,1,1,Coimbatore,17,0,Unfurnished,Apartment,98.72,High-rise living with amenities
+2593,4,4,Nagercoil,3,0,Unfurnished,Independent House,31.39,Standalone house with private space
+4813,5,4,Tiruppur,2,0,Furnished,Villa,253.76,Luxury living with premium amenities
+1166,1,1,Madurai,20,16,Furnished,Apartment,62.19,High-rise living with amenities
+6294,0,0,Ramanathapuram,0,2,Unfurnished,Plot,71.88,Land for construction or investment
+1168,3,3,Nagapattinam,2,2,Unfurnished,Apartment,13.01,High-rise living with amenities
+1683,5,4,Kumbakonam,2,0,Unfurnished,Independent House,42.77,Standalone house with private space
+2193,4,4,Tenkasi,1,4,Furnished,Independent House,52.9,Standalone house with private space
+6399,0,0,Sivaganga,0,5,Unfurnished,Plot,37.1,Land for construction or investment
+4786,4,4,Pudukkottai,2,0,Furnished,Villa,226.9,Luxury living with premium amenities
+6490,3,3,Chennai,2,26,Unfurnished,Villa,401.97,Luxury living with premium amenities
+5723,0,0,Kumbakonam,0,20,Unfurnished,Plot,25.61,Land for construction or investment
+4994,0,0,Thanjavur,0,1,Unfurnished,Plot,33.1,Land for construction or investment
+2591,3,3,Thoothukudi,3,5,Unfurnished,Independent House,73.43,Standalone house with private space
+4697,5,4,Salem,2,0,Semi-Furnished,Villa,409.69,Luxury living with premium amenities
+1195,3,3,Tiruchirappalli,9,8,Furnished,Apartment,83.43,High-rise living with amenities
+5504,0,0,Dharmapuri,0,4,Unfurnished,Plot,32.48,Land for construction or investment
+5949,6,4,Tiruppur,1,3,Furnished,Villa,478.69,Luxury living with premium amenities
+729,3,4,Salem,1,2,Furnished,Apartment,21.01,High-rise living with amenities
+3633,5,4,Madurai,2,2,Furnished,Villa,812.06,Luxury living with premium amenities
+4775,6,4,Dharmapuri,1,2,Unfurnished,Villa,186.43,Luxury living with premium amenities
+3360,4,4,Krishnagiri,3,7,Unfurnished,Independent House,26.66,Standalone house with private space
+3506,4,4,Tirunelveli,2,0,Semi-Furnished,Independent House,116.92,Standalone house with private space
+4635,0,0,Madurai,0,0,Unfurnished,Plot,255.44,Land for construction or investment
+2408,6,4,Nagapattinam,1,1,Unfurnished,Villa,27.64,Luxury living with premium amenities
+4453,3,4,Tiruvannamalai,2,3,Furnished,Villa,195.93,Luxury living with premium amenities
+1261,1,2,Coimbatore,24,1,Unfurnished,Apartment,84.33,High-rise living with amenities
+5477,0,0,Tirupathur,0,0,Unfurnished,Plot,29.78,Land for construction or investment
+3386,2,3,Tiruppur,3,3,Unfurnished,Independent House,144.47,Standalone house with private space
+6196,5,4,Kancheepuram,2,0,Furnished,Villa,611.74,Luxury living with premium amenities
+1105,2,2,Erode,7,3,Semi-Furnished,Apartment,52.58,High-rise living with amenities
+2704,3,4,Pudukkottai,1,6,Semi-Furnished,Independent House,46.43,Standalone house with private space
+2410,5,4,Vellore,3,3,Unfurnished,Independent House,54.88,Standalone house with private space
+761,4,4,Madurai,1,3,Furnished,Apartment,44.94,High-rise living with amenities
+3386,5,4,Tirunelveli,2,7,Furnished,Villa,161.71,Luxury living with premium amenities
+2553,3,3,Tenkasi,3,5,Unfurnished,Independent House,41.32,Standalone house with private space
+3693,2,2,Udhagamandalam,1,2,Unfurnished,Independent House,70.91,Standalone house with private space
+6516,0,0,Ariyalur,0,0,Unfurnished,Plot,61.83,Land for construction or investment
+1011,2,3,Tiruchirappalli,16,11,Unfurnished,Apartment,73.78,High-rise living with amenities
+4438,5,4,Ariyalur,2,5,Semi-Furnished,Independent House,95.85,Standalone house with private space
+4394,4,4,Erode,1,11,Furnished,Villa,164.04,Luxury living with premium amenities
+7452,0,0,Tenkasi,0,0,Unfurnished,Plot,100.4,Land for construction or investment
+7842,0,0,Kumbakonam,0,3,Unfurnished,Plot,60.0,Land for construction or investment
+3306,3,3,Dindigul,2,3,Semi-Furnished,Independent House,32.97,Standalone house with private space
+4483,0,0,Thanjavur,0,5,Unfurnished,Plot,42.89,Land for construction or investment
+4952,0,0,Dindigul,0,0,Unfurnished,Plot,34.81,Land for construction or investment
+1202,1,2,Tiruchirappalli,15,0,Semi-Furnished,Apartment,138.43,High-rise living with amenities
+3479,0,0,Karur,0,2,Unfurnished,Plot,36.74,Land for construction or investment
+4042,0,0,Ramanathapuram,0,7,Unfurnished,Plot,25.53,Land for construction or investment
+2302,5,4,Tirupathur,1,0,Unfurnished,Independent House,40.79,Standalone house with private space
+6304,0,0,Tiruppur,0,0,Unfurnished,Plot,89.68,Land for construction or investment
+1485,4,4,Kallakurichi,23,1,Furnished,Apartment,20.33,High-rise living with amenities
+5718,6,4,Chennai,1,0,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+3664,4,4,Coimbatore,3,4,Semi-Furnished,Independent House,503.61,Standalone house with private space
+4243,4,4,Tirupathur,1,2,Furnished,Villa,96.06,Luxury living with premium amenities
+4677,3,4,Chennai,2,4,Furnished,Villa,972.26,Luxury living with premium amenities
+5123,0,0,Thanjavur,0,7,Unfurnished,Plot,50.83,Land for construction or investment
+6183,0,0,Kallakurichi,0,0,Unfurnished,Plot,28.07,Land for construction or investment
+1763,2,2,Madurai,18,17,Semi-Furnished,Apartment,94.93,High-rise living with amenities
+4356,6,4,Tiruvannamalai,1,19,Semi-Furnished,Villa,118.6,Luxury living with premium amenities
+3618,2,3,Sivaganga,2,4,Semi-Furnished,Independent House,58.64,Standalone house with private space
+7792,0,0,Krishnagiri,0,8,Unfurnished,Plot,71.26,Land for construction or investment
+3338,5,4,Salem,1,5,Unfurnished,Independent House,96.17,Standalone house with private space
+1046,3,3,Salem,23,13,Unfurnished,Apartment,17.05,High-rise living with amenities
+912,2,3,Coimbatore,12,1,Semi-Furnished,Apartment,114.44,High-rise living with amenities
+853,2,3,Dindigul,14,2,Semi-Furnished,Apartment,19.78,High-rise living with amenities
+2550,0,0,Dharmapuri,0,4,Unfurnished,Plot,28.64,Land for construction or investment
+2852,4,4,Udhagamandalam,2,10,Unfurnished,Independent House,38.2,Standalone house with private space
+2815,5,4,Tiruppur,3,5,Furnished,Independent House,149.85,Standalone house with private space
+6790,0,0,Kancheepuram,0,9,Unfurnished,Plot,115.98,Land for construction or investment
+2611,4,4,Thoothukudi,1,9,Semi-Furnished,Independent House,46.59,Standalone house with private space
+2888,5,4,Nagapattinam,3,7,Unfurnished,Independent House,60.48,Standalone house with private space
+5923,0,0,Dharmapuri,0,3,Unfurnished,Plot,36.63,Land for construction or investment
+3327,4,4,Kallakurichi,2,7,Furnished,Independent House,76.93,Standalone house with private space
+6602,0,0,Tiruppur,0,5,Unfurnished,Plot,95.81,Land for construction or investment
+1201,1,2,Madurai,1,20,Semi-Furnished,Apartment,100.93,High-rise living with amenities
+2135,3,3,Tirunelveli,2,13,Unfurnished,Independent House,40.25,Standalone house with private space
+6099,0,0,Tirunelveli,0,8,Unfurnished,Plot,121.2,Land for construction or investment
+4522,0,0,Tiruchirappalli,0,1,Unfurnished,Plot,333.81,Land for construction or investment
+3825,4,4,Perambalur,2,6,Unfurnished,Independent House,47.77,Standalone house with private space
+5531,0,0,Thanjavur,0,3,Unfurnished,Plot,55.89,Land for construction or investment
+5861,0,0,Hosur,0,1,Unfurnished,Plot,144.08,Land for construction or investment
+1887,3,4,Tirunelveli,17,4,Furnished,Apartment,45.61,High-rise living with amenities
+1363,4,4,Perambalur,14,5,Unfurnished,Apartment,14.84,High-rise living with amenities
+3254,5,4,Thoothukudi,3,7,Semi-Furnished,Independent House,150.17,Standalone house with private space
+4861,6,4,Udhagamandalam,1,0,Furnished,Villa,107.46,Luxury living with premium amenities
+2183,4,4,Krishnagiri,1,1,Semi-Furnished,Independent House,49.26,Standalone house with private space
+5186,0,0,Vellore,0,8,Unfurnished,Plot,69.07,Land for construction or investment
+4224,0,0,Krishnagiri,0,1,Unfurnished,Plot,44.75,Land for construction or investment
+4113,2,3,Vellore,1,4,Semi-Furnished,Independent House,102.47,Standalone house with private space
+3263,2,3,Thoothukudi,2,1,Semi-Furnished,Independent House,185.24,Standalone house with private space
+3797,2,2,Karur,3,4,Unfurnished,Independent House,33.91,Standalone house with private space
+4585,0,0,Theni,0,0,Unfurnished,Plot,57.94,Land for construction or investment
+4322,0,0,Nagapattinam,0,15,Unfurnished,Plot,32.4,Land for construction or investment
+3432,3,3,Ramanathapuram,1,2,Unfurnished,Independent House,33.92,Standalone house with private space
+2408,2,2,Vellore,1,1,Furnished,Independent House,106.77,Standalone house with private space
+2708,5,4,Ariyalur,1,10,Semi-Furnished,Independent House,16.51,Standalone house with private space
+4151,3,3,Kumbakonam,2,10,Unfurnished,Independent House,32.99,Standalone house with private space
+1036,4,4,Vellore,2,4,Unfurnished,Apartment,16.77,High-rise living with amenities
+2054,4,4,Tiruchirappalli,1,5,Unfurnished,Independent House,91.57,Standalone house with private space
+2858,0,0,Vellore,0,0,Unfurnished,Plot,46.34,Land for construction or investment
+717,3,4,Coimbatore,12,7,Unfurnished,Apartment,67.1,High-rise living with amenities
+6262,3,3,Tiruvannamalai,1,0,Furnished,Villa,290.78,Luxury living with premium amenities
+4672,0,0,Hosur,0,5,Unfurnished,Plot,66.45,Land for construction or investment
+9337,0,0,Kallakurichi,0,0,Unfurnished,Plot,89.37,Land for construction or investment
+1586,3,4,Erode,14,4,Unfurnished,Apartment,31.34,High-rise living with amenities
+4337,2,2,Theni,2,4,Semi-Furnished,Independent House,99.54,Standalone house with private space
+1440,4,4,Madurai,13,1,Unfurnished,Apartment,143.47,High-rise living with amenities
+3395,5,4,Tenkasi,2,8,Unfurnished,Independent House,24.3,Standalone house with private space
+4272,0,0,Krishnagiri,0,0,Unfurnished,Plot,71.58,Land for construction or investment
+2997,2,2,Erode,1,2,Unfurnished,Independent House,144.64,Standalone house with private space
+1347,2,3,Hosur,7,7,Semi-Furnished,Apartment,63.22,High-rise living with amenities
+6932,0,0,Sivaganga,0,3,Unfurnished,Plot,81.51,Land for construction or investment
+2238,5,4,Pudukkottai,3,1,Unfurnished,Independent House,44.08,Standalone house with private space
+4806,4,4,Karaikudi,1,2,Unfurnished,Villa,52.74,Luxury living with premium amenities
+5375,0,0,Coimbatore,0,4,Unfurnished,Plot,310.82,Land for construction or investment
+5317,0,0,Erode,0,6,Unfurnished,Plot,86.31,Land for construction or investment
+3975,5,4,Dharmapuri,1,5,Furnished,Villa,148.89,Luxury living with premium amenities
+4236,5,4,Tenkasi,2,7,Unfurnished,Independent House,37.97,Standalone house with private space
+5160,0,0,Udhagamandalam,0,9,Unfurnished,Plot,37.02,Land for construction or investment
+4060,0,0,Dharmapuri,0,2,Unfurnished,Plot,48.46,Land for construction or investment
+8326,0,0,Krishnagiri,0,1,Unfurnished,Plot,75.95,Land for construction or investment
+7814,0,0,Perambalur,0,2,Unfurnished,Plot,46.24,Land for construction or investment
+1189,3,4,Madurai,24,1,Semi-Furnished,Apartment,159.58,High-rise living with amenities
+648,3,4,Perambalur,14,14,Semi-Furnished,Apartment,7.27,High-rise living with amenities
+4800,0,0,Udhagamandalam,0,10,Unfurnished,Plot,29.51,Land for construction or investment
+698,4,4,Theni,9,9,Unfurnished,Apartment,7.48,High-rise living with amenities
+3342,5,4,Theni,3,3,Unfurnished,Independent House,57.89,Standalone house with private space
+2644,4,4,Thanjavur,3,3,Unfurnished,Independent House,71.25,Standalone house with private space
+5458,0,0,Salem,0,2,Unfurnished,Plot,82.78,Land for construction or investment
+8158,0,0,Pudukkottai,0,6,Unfurnished,Plot,87.47,Land for construction or investment
+979,4,4,Nagercoil,7,4,Semi-Furnished,Apartment,8.43,High-rise living with amenities
+6203,0,0,Kallakurichi,0,0,Unfurnished,Plot,41.4,Land for construction or investment
+6649,0,0,Karaikudi,0,15,Unfurnished,Plot,79.42,Land for construction or investment
+6226,4,4,Kancheepuram,2,0,Furnished,Villa,532.72,Luxury living with premium amenities
+5349,0,0,Sivaganga,0,1,Unfurnished,Plot,36.42,Land for construction or investment
+4796,5,4,Tiruppur,2,1,Semi-Furnished,Villa,384.23,Luxury living with premium amenities
+5160,0,0,Thanjavur,0,1,Unfurnished,Plot,65.62,Land for construction or investment
+3244,2,2,Tiruvannamalai,1,7,Unfurnished,Independent House,65.54,Standalone house with private space
+7739,0,0,Dharmapuri,0,0,Unfurnished,Plot,104.15,Land for construction or investment
+2819,4,4,Nagercoil,3,3,Semi-Furnished,Independent House,60.58,Standalone house with private space
+1863,0,0,Dharmapuri,0,2,Unfurnished,Plot,9.16,Land for construction or investment
+6826,0,0,Salem,0,11,Unfurnished,Plot,217.09,Land for construction or investment
+5600,0,0,Pudukkottai,0,13,Unfurnished,Plot,58.49,Land for construction or investment
+5515,5,4,Vellore,1,0,Semi-Furnished,Villa,230.78,Luxury living with premium amenities
+3156,0,0,Viluppuram,0,6,Unfurnished,Plot,42.69,Land for construction or investment
+2647,3,3,Thanjavur,2,19,Semi-Furnished,Independent House,25.27,Standalone house with private space
+5794,3,4,Dharmapuri,2,1,Furnished,Villa,116.76,Luxury living with premium amenities
+2163,4,4,Tiruppur,1,4,Semi-Furnished,Independent House,113.82,Standalone house with private space
+5466,4,4,Tiruchirappalli,2,4,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+4964,4,4,Vellore,2,2,Unfurnished,Villa,435.24,Luxury living with premium amenities
+2510,3,4,Karaikudi,1,9,Furnished,Independent House,27.09,Standalone house with private space
+4284,0,0,Theni,0,4,Unfurnished,Plot,30.03,Land for construction or investment
+3984,6,4,Dharmapuri,2,9,Furnished,Villa,148.99,Luxury living with premium amenities
+5061,5,4,Karaikudi,2,6,Furnished,Villa,59.23,Luxury living with premium amenities
+5176,4,4,Kancheepuram,2,3,Semi-Furnished,Villa,283.61,Luxury living with premium amenities
+1046,2,3,Vellore,11,0,Semi-Furnished,Apartment,46.86,High-rise living with amenities
+3927,5,4,Kancheepuram,1,0,Unfurnished,Villa,216.07,Luxury living with premium amenities
+1117,0,0,Perambalur,0,14,Unfurnished,Plot,5.0,Land for construction or investment
+6154,0,0,Kumbakonam,0,3,Unfurnished,Plot,81.15,Land for construction or investment
+6855,0,0,Pudukkottai,0,2,Unfurnished,Plot,95.5,Land for construction or investment
+1325,4,4,Vellore,22,0,Semi-Furnished,Apartment,31.78,High-rise living with amenities
+4371,5,4,Nagercoil,1,3,Semi-Furnished,Independent House,53.85,Standalone house with private space
+5225,0,0,Karur,0,0,Unfurnished,Plot,45.38,Land for construction or investment
+7562,0,0,Karur,0,7,Unfurnished,Plot,115.13,Land for construction or investment
+966,4,4,Tirupathur,11,0,Furnished,Apartment,12.48,High-rise living with amenities
+4301,0,0,Perambalur,0,2,Unfurnished,Plot,36.61,Land for construction or investment
+5122,5,4,Tiruvannamalai,1,1,Semi-Furnished,Villa,163.75,Luxury living with premium amenities
+7937,0,0,Pudukkottai,0,10,Unfurnished,Plot,83.17,Land for construction or investment
+2805,5,4,Karaikudi,2,20,Unfurnished,Independent House,23.8,Standalone house with private space
+1957,4,4,Tiruppur,1,7,Semi-Furnished,Independent House,106.42,Standalone house with private space
+6824,0,0,Ariyalur,0,3,Unfurnished,Plot,45.56,Land for construction or investment
+4922,6,4,Karaikudi,2,3,Furnished,Villa,168.42,Luxury living with premium amenities
+1234,2,2,Tenkasi,8,8,Unfurnished,Apartment,12.82,High-rise living with amenities
+2498,5,4,Tirupathur,2,2,Unfurnished,Independent House,44.86,Standalone house with private space
+3075,3,3,Dharmapuri,2,1,Unfurnished,Independent House,67.11,Standalone house with private space
+3561,5,4,Hosur,1,7,Furnished,Villa,261.18,Luxury living with premium amenities
+4248,5,4,Salem,2,7,Unfurnished,Independent House,193.17,Standalone house with private space
+3720,2,3,Pudukkottai,1,2,Unfurnished,Independent House,58.44,Standalone house with private space
+5067,5,4,Krishnagiri,2,0,Furnished,Villa,221.37,Luxury living with premium amenities
+6779,0,0,Theni,0,5,Unfurnished,Plot,33.57,Land for construction or investment
+4534,0,0,Theni,0,9,Unfurnished,Plot,49.1,Land for construction or investment
+3686,5,4,Karaikudi,1,11,Furnished,Independent House,40.68,Standalone house with private space
+4997,0,0,Karur,0,1,Unfurnished,Plot,51.19,Land for construction or investment
+4894,0,0,Udhagamandalam,0,11,Unfurnished,Plot,30.08,Land for construction or investment
+4044,6,4,Dindigul,2,2,Furnished,Villa,145.87,Luxury living with premium amenities
+6135,0,0,Ariyalur,0,4,Unfurnished,Plot,27.53,Land for construction or investment
+5536,0,0,Tirupathur,0,17,Unfurnished,Plot,51.5,Land for construction or investment
+3941,5,4,Tirunelveli,2,2,Unfurnished,Independent House,237.55,Standalone house with private space
+3906,0,0,Udhagamandalam,0,10,Unfurnished,Plot,20.03,Land for construction or investment
+3285,5,4,Madurai,1,2,Semi-Furnished,Independent House,518.18,Standalone house with private space
+3791,2,2,Nagapattinam,1,6,Semi-Furnished,Independent House,61.16,Standalone house with private space
+1883,4,4,Pudukkottai,11,11,Semi-Furnished,Apartment,21.73,High-rise living with amenities
+3129,3,3,Karaikudi,1,1,Unfurnished,Independent House,82.94,Standalone house with private space
+2764,2,2,Erode,2,9,Unfurnished,Independent House,58.2,Standalone house with private space
+5752,0,0,Pudukkottai,0,6,Unfurnished,Plot,77.94,Land for construction or investment
+7476,0,0,Pudukkottai,0,1,Unfurnished,Plot,27.65,Land for construction or investment
+6317,4,4,Coimbatore,1,3,Furnished,Villa,850.14,Luxury living with premium amenities
+1116,4,4,Dindigul,16,2,Semi-Furnished,Apartment,12.03,High-rise living with amenities
+7445,0,0,Tenkasi,0,2,Unfurnished,Plot,63.85,Land for construction or investment
+5465,0,0,Karur,0,0,Unfurnished,Plot,24.11,Land for construction or investment
+6760,0,0,Sivaganga,0,0,Unfurnished,Plot,66.67,Land for construction or investment
+1304,4,4,Karur,17,1,Semi-Furnished,Apartment,24.76,High-rise living with amenities
+2738,2,2,Dharmapuri,2,2,Semi-Furnished,Independent House,48.4,Standalone house with private space
+4116,0,0,Ramanathapuram,0,6,Unfurnished,Plot,58.63,Land for construction or investment
+1494,3,3,Sivaganga,16,2,Semi-Furnished,Apartment,12.63,High-rise living with amenities
+7781,0,0,Viluppuram,0,9,Unfurnished,Plot,58.71,Land for construction or investment
+6105,0,0,Ramanathapuram,0,5,Unfurnished,Plot,85.4,Land for construction or investment
+2983,2,3,Thanjavur,1,0,Unfurnished,Independent House,34.13,Standalone house with private space
+3731,0,0,Ramanathapuram,0,5,Unfurnished,Plot,21.27,Land for construction or investment
+1486,3,4,Coimbatore,22,0,Unfurnished,Apartment,221.42,High-rise living with amenities
+5283,5,4,Madurai,1,1,Furnished,Villa,655.82,Luxury living with premium amenities
+5111,0,0,Karaikudi,0,9,Unfurnished,Plot,71.87,Land for construction or investment
+6806,0,0,Tiruppur,0,5,Unfurnished,Plot,228.22,Land for construction or investment
+3481,0,0,Tirupathur,0,3,Unfurnished,Plot,41.65,Land for construction or investment
+3999,0,0,Erode,0,0,Unfurnished,Plot,55.19,Land for construction or investment
+4483,0,0,Thanjavur,0,1,Unfurnished,Plot,67.07,Land for construction or investment
+6270,0,0,Dharmapuri,0,10,Unfurnished,Plot,53.7,Land for construction or investment
+5769,0,0,Vellore,0,7,Unfurnished,Plot,147.83,Land for construction or investment
+3423,3,3,Krishnagiri,2,1,Unfurnished,Independent House,76.65,Standalone house with private space
+3739,5,4,Tiruvannamalai,1,11,Furnished,Independent House,57.73,Standalone house with private space
+6508,0,0,Tirupathur,0,0,Unfurnished,Plot,55.89,Land for construction or investment
+1688,3,4,Salem,25,2,Unfurnished,Apartment,34.45,High-rise living with amenities
+7160,0,0,Tiruppur,0,3,Unfurnished,Plot,267.3,Land for construction or investment
+2919,4,4,Karur,2,2,Unfurnished,Independent House,37.32,Standalone house with private space
+4464,6,4,Tiruppur,2,6,Furnished,Villa,440.5,Luxury living with premium amenities
+5364,0,0,Pudukkottai,0,12,Unfurnished,Plot,52.76,Land for construction or investment
+5709,5,4,Thoothukudi,1,1,Furnished,Villa,316.77,Luxury living with premium amenities
+1026,3,3,Hosur,25,12,Semi-Furnished,Apartment,28.52,High-rise living with amenities
+5738,5,4,Tiruchirappalli,1,0,Unfurnished,Villa,967.6,Luxury living with premium amenities
+6423,0,0,Udhagamandalam,0,16,Unfurnished,Plot,131.87,Land for construction or investment
+2376,4,4,Kumbakonam,3,8,Unfurnished,Independent House,46.06,Standalone house with private space
+7128,0,0,Dindigul,0,1,Unfurnished,Plot,49.54,Land for construction or investment
+1254,1,2,Ramanathapuram,5,0,Semi-Furnished,Apartment,17.28,High-rise living with amenities
+8257,0,0,Pudukkottai,0,1,Unfurnished,Plot,89.9,Land for construction or investment
+5470,0,0,Tenkasi,0,1,Unfurnished,Plot,44.2,Land for construction or investment
+2797,5,4,Kallakurichi,3,4,Semi-Furnished,Independent House,45.65,Standalone house with private space
+3946,4,4,Tirupathur,1,6,Furnished,Villa,80.36,Luxury living with premium amenities
+847,2,2,Karur,12,0,Semi-Furnished,Apartment,11.38,High-rise living with amenities
+5950,4,4,Coimbatore,1,11,Furnished,Villa,836.54,Luxury living with premium amenities
+8065,0,0,Kancheepuram,0,1,Unfurnished,Plot,194.49,Land for construction or investment
+2930,4,4,Madurai,2,7,Semi-Furnished,Independent House,325.1,Standalone house with private space
+5246,0,0,Thoothukudi,0,0,Unfurnished,Plot,127.53,Land for construction or investment
+1169,4,4,Theni,8,0,Furnished,Apartment,16.08,High-rise living with amenities
+7242,0,0,Tenkasi,0,8,Unfurnished,Plot,88.29,Land for construction or investment
+4108,0,0,Udhagamandalam,0,0,Unfurnished,Plot,27.57,Land for construction or investment
+5857,0,0,Tiruchirappalli,0,12,Unfurnished,Plot,326.92,Land for construction or investment
+6962,0,0,Kancheepuram,0,10,Unfurnished,Plot,136.13,Land for construction or investment
+1291,3,4,Tenkasi,19,4,Unfurnished,Apartment,21.19,High-rise living with amenities
+1197,2,3,Sivaganga,2,1,Unfurnished,Independent House,8.7,Standalone house with private space
+3451,3,4,Hosur,1,2,Unfurnished,Independent House,215.26,Standalone house with private space
+5511,5,4,Tiruchirappalli,1,11,Furnished,Villa,624.71,Luxury living with premium amenities
+3915,4,4,Tiruppur,2,2,Furnished,Independent House,244.21,Standalone house with private space
+7918,0,0,Tiruvannamalai,0,4,Unfurnished,Plot,105.83,Land for construction or investment
+3876,4,4,Vellore,3,6,Semi-Furnished,Independent House,139.17,Standalone house with private space
+5613,0,0,Kumbakonam,0,0,Unfurnished,Plot,102.84,Land for construction or investment
+3097,0,0,Tiruvannamalai,0,2,Unfurnished,Plot,26.48,Land for construction or investment
+4447,3,4,Kallakurichi,3,15,Furnished,Independent House,78.71,Standalone house with private space
+5236,0,0,Sivaganga,0,4,Unfurnished,Plot,68.81,Land for construction or investment
+5565,0,0,Karur,0,5,Unfurnished,Plot,88.51,Land for construction or investment
+8042,0,0,Karaikudi,0,0,Unfurnished,Plot,112.3,Land for construction or investment
+2505,3,3,Kallakurichi,2,3,Unfurnished,Independent House,46.62,Standalone house with private space
+3519,0,0,Nagercoil,0,0,Unfurnished,Plot,59.75,Land for construction or investment
+4856,0,0,Viluppuram,0,17,Unfurnished,Plot,53.85,Land for construction or investment
+4307,5,4,Thanjavur,1,2,Furnished,Villa,60.56,Luxury living with premium amenities
+3593,6,4,Chennai,2,4,Furnished,Villa,1000.0,Luxury living with premium amenities
+4916,6,4,Salem,2,1,Furnished,Villa,348.92,Luxury living with premium amenities
+3054,2,2,Perambalur,2,0,Unfurnished,Independent House,26.09,Standalone house with private space
+3542,5,4,Coimbatore,1,0,Furnished,Villa,990.15,Luxury living with premium amenities
+2793,5,4,Kumbakonam,1,8,Unfurnished,Independent House,70.77,Standalone house with private space
+936,4,4,Thanjavur,9,4,Semi-Furnished,Apartment,15.44,High-rise living with amenities
+618,2,2,Kancheepuram,5,13,Unfurnished,Apartment,16.66,High-rise living with amenities
+3076,2,3,Nagercoil,3,2,Semi-Furnished,Independent House,65.08,Standalone house with private space
+5213,5,4,Tiruchirappalli,2,0,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+4248,3,3,Ariyalur,1,2,Semi-Furnished,Villa,90.32,Luxury living with premium amenities
+1454,3,3,Chennai,19,3,Furnished,Apartment,288.76,High-rise living with amenities
+5531,0,0,Sivaganga,0,6,Unfurnished,Plot,35.11,Land for construction or investment
+949,4,4,Erode,19,2,Semi-Furnished,Apartment,49.15,High-rise living with amenities
+721,2,3,Tiruvannamalai,2,2,Furnished,Apartment,12.58,High-rise living with amenities
+5900,0,0,Salem,0,4,Unfurnished,Plot,169.96,Land for construction or investment
+6263,0,0,Tirunelveli,0,1,Unfurnished,Plot,215.22,Land for construction or investment
+1013,4,4,Thoothukudi,10,1,Semi-Furnished,Apartment,29.97,High-rise living with amenities
+5146,5,4,Tiruchirappalli,2,0,Unfurnished,Villa,966.04,Luxury living with premium amenities
+4074,5,4,Chennai,3,0,Semi-Furnished,Independent House,589.24,Standalone house with private space
+3597,4,4,Coimbatore,1,2,Unfurnished,Independent House,431.14,Standalone house with private space
+2272,0,0,Dindigul,0,0,Unfurnished,Plot,19.38,Land for construction or investment
+2520,3,3,Tenkasi,1,2,Unfurnished,Independent House,44.08,Standalone house with private space
+2912,3,3,Nagapattinam,2,0,Unfurnished,Independent House,37.97,Standalone house with private space
+3051,3,3,Chennai,1,2,Semi-Furnished,Independent House,663.89,Standalone house with private space
+3112,3,3,Sivaganga,1,5,Unfurnished,Independent House,52.44,Standalone house with private space
+6162,0,0,Tirupathur,0,2,Unfurnished,Plot,56.28,Land for construction or investment
+2934,3,3,Udhagamandalam,2,5,Furnished,Independent House,103.38,Standalone house with private space
+5018,4,4,Chennai,1,12,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+6929,0,0,Viluppuram,0,6,Unfurnished,Plot,45.48,Land for construction or investment
+1231,3,3,Ariyalur,18,0,Unfurnished,Apartment,10.82,High-rise living with amenities
+825,1,1,Ariyalur,7,0,Unfurnished,Apartment,6.51,High-rise living with amenities
+3072,3,3,Kancheepuram,1,2,Unfurnished,Independent House,185.14,Standalone house with private space
+4871,4,4,Coimbatore,1,4,Semi-Furnished,Villa,649.66,Luxury living with premium amenities
+2677,0,0,Ariyalur,0,0,Unfurnished,Plot,40.5,Land for construction or investment
+5739,0,0,Sivaganga,0,2,Unfurnished,Plot,67.87,Land for construction or investment
+2314,5,4,Dindigul,2,6,Semi-Furnished,Independent House,70.18,Standalone house with private space
+5969,4,4,Madurai,1,5,Semi-Furnished,Villa,598.35,Luxury living with premium amenities
+6140,0,0,Thoothukudi,0,2,Unfurnished,Plot,79.5,Land for construction or investment
+811,4,4,Salem,16,1,Semi-Furnished,Apartment,22.28,High-rise living with amenities
+6878,0,0,Krishnagiri,0,7,Unfurnished,Plot,81.44,Land for construction or investment
+1544,2,3,Madurai,8,8,Semi-Furnished,Apartment,118.97,High-rise living with amenities
+5124,0,0,Hosur,0,9,Unfurnished,Plot,79.31,Land for construction or investment
+4865,5,4,Karur,1,1,Furnished,Villa,181.57,Luxury living with premium amenities
+3540,4,4,Tirupathur,2,4,Unfurnished,Independent House,20.75,Standalone house with private space
+7456,0,0,Karaikudi,0,6,Unfurnished,Plot,59.0,Land for construction or investment
+3006,0,0,Tirunelveli,0,5,Unfurnished,Plot,37.1,Land for construction or investment
+2272,4,4,Dindigul,2,2,Semi-Furnished,Independent House,71.22,Standalone house with private space
+4883,0,0,Dindigul,0,0,Unfurnished,Plot,81.67,Land for construction or investment
+1062,3,4,Karaikudi,12,0,Semi-Furnished,Apartment,15.21,High-rise living with amenities
+3519,3,4,Chennai,1,0,Unfurnished,Independent House,629.75,Standalone house with private space
+7465,0,0,Tirupathur,0,2,Unfurnished,Plot,35.13,Land for construction or investment
+7593,0,0,Sivaganga,0,0,Unfurnished,Plot,63.18,Land for construction or investment
+1877,3,4,Ariyalur,3,5,Unfurnished,Independent House,37.1,Standalone house with private space
+2462,5,4,Viluppuram,3,4,Semi-Furnished,Independent House,29.43,Standalone house with private space
+3648,0,0,Madurai,0,22,Unfurnished,Plot,371.31,Land for construction or investment
+4611,0,0,Pudukkottai,0,3,Unfurnished,Plot,20.67,Land for construction or investment
+920,4,4,Krishnagiri,3,3,Unfurnished,Apartment,14.68,High-rise living with amenities
+1270,2,2,Dharmapuri,13,0,Unfurnished,Apartment,12.25,High-rise living with amenities
+3364,4,4,Salem,1,2,Unfurnished,Independent House,192.4,Standalone house with private space
+1151,4,4,Vellore,24,0,Unfurnished,Apartment,57.51,High-rise living with amenities
+5367,0,0,Thoothukudi,0,0,Unfurnished,Plot,144.69,Land for construction or investment
+4944,0,0,Udhagamandalam,0,0,Unfurnished,Plot,23.0,Land for construction or investment
+5111,0,0,Salem,0,1,Unfurnished,Plot,195.42,Land for construction or investment
+6598,3,3,Tirupathur,2,11,Furnished,Villa,210.84,Luxury living with premium amenities
+3464,3,4,Udhagamandalam,1,4,Unfurnished,Independent House,75.34,Standalone house with private space
+4999,0,0,Perambalur,0,8,Unfurnished,Plot,23.41,Land for construction or investment
+1119,2,3,Madurai,21,2,Semi-Furnished,Apartment,120.88,High-rise living with amenities
+6171,0,0,Thanjavur,0,2,Unfurnished,Plot,82.04,Land for construction or investment
+3709,0,0,Salem,0,4,Unfurnished,Plot,58.5,Land for construction or investment
+3095,2,3,Madurai,2,3,Unfurnished,Independent House,282.99,Standalone house with private space
+1330,1,1,Madurai,11,2,Semi-Furnished,Apartment,129.0,High-rise living with amenities
+5500,4,4,Tirunelveli,1,1,Furnished,Villa,299.51,Luxury living with premium amenities
+4212,4,4,Coimbatore,1,0,Furnished,Villa,803.85,Luxury living with premium amenities
+4379,4,4,Chennai,2,2,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+1680,2,2,Thanjavur,2,4,Semi-Furnished,Independent House,31.53,Standalone house with private space
+5747,4,4,Tiruchirappalli,2,0,Furnished,Villa,719.42,Luxury living with premium amenities
+8611,0,0,Coimbatore,0,3,Unfurnished,Plot,675.07,Land for construction or investment
+4120,0,0,Erode,0,2,Unfurnished,Plot,50.33,Land for construction or investment
+3733,3,3,Theni,3,4,Unfurnished,Independent House,53.45,Standalone house with private space
+4305,3,3,Erode,2,1,Semi-Furnished,Independent House,86.0,Standalone house with private space
+1018,3,4,Kumbakonam,2,3,Unfurnished,Apartment,9.89,High-rise living with amenities
+5341,0,0,Dharmapuri,0,3,Unfurnished,Plot,75.23,Land for construction or investment
+3169,2,3,Hosur,3,3,Semi-Furnished,Independent House,182.49,Standalone house with private space
+3311,4,4,Thoothukudi,1,10,Unfurnished,Independent House,114.67,Standalone house with private space
+5308,4,4,Perambalur,1,0,Unfurnished,Villa,144.77,Luxury living with premium amenities
+4912,0,0,Tiruvannamalai,0,7,Unfurnished,Plot,23.73,Land for construction or investment
+3414,5,4,Karur,3,14,Unfurnished,Independent House,68.03,Standalone house with private space
+4945,0,0,Tenkasi,0,0,Unfurnished,Plot,39.31,Land for construction or investment
+3251,5,4,Madurai,1,3,Unfurnished,Independent House,420.37,Standalone house with private space
+4970,4,4,Thanjavur,2,9,Furnished,Villa,94.82,Luxury living with premium amenities
+2840,0,0,Salem,0,1,Unfurnished,Plot,43.4,Land for construction or investment
+3841,3,3,Thanjavur,1,1,Semi-Furnished,Independent House,73.11,Standalone house with private space
+4404,4,4,Hosur,1,3,Furnished,Villa,273.41,Luxury living with premium amenities
+3916,5,4,Dindigul,2,3,Unfurnished,Independent House,45.94,Standalone house with private space
+7084,0,0,Kallakurichi,0,19,Unfurnished,Plot,90.79,Land for construction or investment
+5223,6,4,Coimbatore,2,2,Furnished,Villa,800.64,Luxury living with premium amenities
+3347,4,4,Karaikudi,2,4,Unfurnished,Independent House,57.13,Standalone house with private space
+5645,4,4,Thoothukudi,1,15,Unfurnished,Villa,324.2,Luxury living with premium amenities
+4802,6,4,Ariyalur,2,9,Semi-Furnished,Villa,82.29,Luxury living with premium amenities
+2899,2,2,Salem,2,2,Furnished,Independent House,104.78,Standalone house with private space
+6390,0,0,Karaikudi,0,4,Unfurnished,Plot,68.67,Land for construction or investment
+2059,6,4,Tiruchirappalli,1,13,Furnished,Villa,416.95,Luxury living with premium amenities
+4981,4,4,Coimbatore,2,5,Furnished,Villa,644.78,Luxury living with premium amenities
+1039,1,2,Hosur,13,6,Semi-Furnished,Apartment,48.89,High-rise living with amenities
+4340,0,0,Dindigul,0,1,Unfurnished,Plot,35.92,Land for construction or investment
+6110,0,0,Perambalur,0,2,Unfurnished,Plot,86.65,Land for construction or investment
+4373,5,4,Erode,2,1,Furnished,Villa,432.24,Luxury living with premium amenities
+1394,2,3,Udhagamandalam,1,15,Unfurnished,Apartment,22.31,High-rise living with amenities
+6929,0,0,Ramanathapuram,0,1,Unfurnished,Plot,58.97,Land for construction or investment
+5513,3,4,Dindigul,1,0,Semi-Furnished,Villa,84.22,Luxury living with premium amenities
+3483,5,4,Dindigul,3,6,Furnished,Independent House,43.89,Standalone house with private space
+3344,5,4,Tirunelveli,2,0,Unfurnished,Independent House,68.43,Standalone house with private space
+6700,0,0,Dharmapuri,0,5,Unfurnished,Plot,50.61,Land for construction or investment
+1363,1,2,Madurai,20,7,Semi-Furnished,Apartment,172.5,High-rise living with amenities
+5351,5,4,Dharmapuri,2,0,Semi-Furnished,Villa,235.25,Luxury living with premium amenities
+7105,0,0,Tiruvannamalai,0,3,Unfurnished,Plot,33.96,Land for construction or investment
+5255,0,0,Viluppuram,0,2,Unfurnished,Plot,65.44,Land for construction or investment
+938,1,2,Thoothukudi,23,0,Semi-Furnished,Apartment,24.48,High-rise living with amenities
+4207,4,4,Krishnagiri,2,8,Unfurnished,Villa,72.19,Luxury living with premium amenities
+5038,0,0,Theni,0,14,Unfurnished,Plot,47.61,Land for construction or investment
+1737,5,4,Tirunelveli,3,0,Unfurnished,Independent House,81.79,Standalone house with private space
+1210,4,4,Kallakurichi,10,3,Furnished,Apartment,31.12,High-rise living with amenities
+3439,5,4,Tirupathur,2,0,Semi-Furnished,Independent House,36.85,Standalone house with private space
+1415,1,1,Tirunelveli,11,0,Furnished,Apartment,71.89,High-rise living with amenities
+3088,0,0,Karaikudi,0,1,Unfurnished,Plot,50.18,Land for construction or investment
+933,3,3,Dharmapuri,19,1,Semi-Furnished,Apartment,15.95,High-rise living with amenities
+6744,0,0,Perambalur,0,1,Unfurnished,Plot,86.58,Land for construction or investment
+5209,0,0,Sivaganga,0,3,Unfurnished,Plot,31.49,Land for construction or investment
+6453,0,0,Viluppuram,0,19,Unfurnished,Plot,32.61,Land for construction or investment
+3641,0,0,Theni,0,4,Unfurnished,Plot,39.73,Land for construction or investment
+7540,0,0,Perambalur,0,0,Unfurnished,Plot,97.3,Land for construction or investment
+3691,4,4,Thoothukudi,2,10,Unfurnished,Villa,221.54,Luxury living with premium amenities
+1000,0,0,Karur,0,4,Unfurnished,Plot,5.8,Land for construction or investment
+5183,5,4,Madurai,2,4,Furnished,Villa,1000.0,Luxury living with premium amenities
+5209,6,4,Thanjavur,2,1,Semi-Furnished,Villa,221.38,Luxury living with premium amenities
+4762,0,0,Kumbakonam,0,6,Unfurnished,Plot,77.26,Land for construction or investment
+3317,3,3,Pudukkottai,3,4,Unfurnished,Independent House,45.42,Standalone house with private space
+6258,0,0,Nagapattinam,0,3,Unfurnished,Plot,73.29,Land for construction or investment
+6088,0,0,Dindigul,0,1,Unfurnished,Plot,62.2,Land for construction or investment
+4491,5,4,Tiruchirappalli,1,3,Furnished,Villa,784.52,Luxury living with premium amenities
+2536,3,3,Tiruppur,2,4,Semi-Furnished,Independent House,116.65,Standalone house with private space
+2727,5,4,Tiruppur,1,0,Unfurnished,Independent House,153.51,Standalone house with private space
+916,3,4,Tiruchirappalli,5,0,Semi-Furnished,Apartment,72.69,High-rise living with amenities
+3747,4,4,Tiruvannamalai,3,3,Semi-Furnished,Independent House,101.94,Standalone house with private space
+5008,0,0,Tirunelveli,0,9,Unfurnished,Plot,133.8,Land for construction or investment
+1193,1,2,Vellore,21,0,Semi-Furnished,Apartment,38.36,High-rise living with amenities
+3550,2,2,Krishnagiri,2,1,Semi-Furnished,Independent House,79.76,Standalone house with private space
+904,1,1,Thoothukudi,13,0,Furnished,Apartment,19.0,High-rise living with amenities
+768,1,1,Dharmapuri,22,9,Furnished,Apartment,6.81,High-rise living with amenities
+917,4,4,Kancheepuram,4,1,Unfurnished,Apartment,35.84,High-rise living with amenities
+5262,3,3,Tirunelveli,1,2,Furnished,Villa,336.68,Luxury living with premium amenities
+5790,0,0,Sivaganga,0,12,Unfurnished,Plot,25.13,Land for construction or investment
+6085,0,0,Karur,0,0,Unfurnished,Plot,60.8,Land for construction or investment
+5345,0,0,Nagapattinam,0,5,Unfurnished,Plot,55.89,Land for construction or investment
+459,3,3,Madurai,5,5,Semi-Furnished,Apartment,30.36,High-rise living with amenities
+4865,6,4,Thoothukudi,2,6,Semi-Furnished,Villa,290.88,Luxury living with premium amenities
+1423,3,4,Tirupathur,23,16,Unfurnished,Apartment,8.0,High-rise living with amenities
+7354,0,0,Nagercoil,0,7,Unfurnished,Plot,92.7,Land for construction or investment
+5632,0,0,Kallakurichi,0,1,Unfurnished,Plot,40.63,Land for construction or investment
+1205,2,2,Perambalur,9,0,Unfurnished,Apartment,8.09,High-rise living with amenities
+3410,2,3,Salem,2,0,Semi-Furnished,Independent House,110.98,Standalone house with private space
+1491,4,4,Nagercoil,13,2,Furnished,Apartment,36.01,High-rise living with amenities
+5500,0,0,Udhagamandalam,0,2,Unfurnished,Plot,55.95,Land for construction or investment
+5601,3,3,Karur,1,3,Semi-Furnished,Villa,190.63,Luxury living with premium amenities
+4449,4,4,Pudukkottai,1,2,Furnished,Villa,171.17,Luxury living with premium amenities
+2186,4,4,Tiruppur,3,0,Semi-Furnished,Independent House,90.11,Standalone house with private space
+4820,0,0,Ramanathapuram,0,8,Unfurnished,Plot,38.02,Land for construction or investment
+3968,5,4,Karur,2,9,Semi-Furnished,Independent House,31.23,Standalone house with private space
+6433,0,0,Theni,0,3,Unfurnished,Plot,42.7,Land for construction or investment
+827,3,4,Tiruchirappalli,1,10,Furnished,Apartment,67.36,High-rise living with amenities
+3446,2,3,Thoothukudi,1,4,Semi-Furnished,Independent House,198.23,Standalone house with private space
+3892,0,0,Sivaganga,0,1,Unfurnished,Plot,47.77,Land for construction or investment
+5376,4,4,Madurai,1,6,Unfurnished,Villa,1000.0,Luxury living with premium amenities
+2398,5,4,Tiruchirappalli,2,1,Furnished,Independent House,269.25,Standalone house with private space
+2207,5,4,Vellore,2,6,Unfurnished,Independent House,93.6,Standalone house with private space
+7964,0,0,Thanjavur,0,1,Unfurnished,Plot,142.54,Land for construction or investment
+1056,4,4,Tiruchirappalli,10,2,Semi-Furnished,Apartment,53.44,High-rise living with amenities
+3402,2,2,Kancheepuram,2,0,Semi-Furnished,Independent House,94.8,Standalone house with private space
+3027,5,4,Tiruppur,1,1,Semi-Furnished,Independent House,99.28,Standalone house with private space
+2331,5,4,Ariyalur,3,9,Furnished,Independent House,18.78,Standalone house with private space
+2847,4,4,Tenkasi,1,3,Unfurnished,Independent House,59.94,Standalone house with private space
+2337,3,4,Dindigul,2,2,Semi-Furnished,Independent House,71.55,Standalone house with private space
+9118,0,0,Dindigul,0,0,Unfurnished,Plot,110.13,Land for construction or investment
+3523,5,4,Thoothukudi,1,3,Unfurnished,Independent House,69.9,Standalone house with private space
+3014,2,2,Tiruppur,1,5,Semi-Furnished,Independent House,112.29,Standalone house with private space
+3364,4,4,Chennai,2,1,Unfurnished,Independent House,451.37,Standalone house with private space
+3476,4,4,Kallakurichi,2,3,Furnished,Independent House,45.43,Standalone house with private space
+5718,3,3,Dindigul,1,18,Furnished,Villa,164.16,Luxury living with premium amenities
+3448,5,4,Kumbakonam,2,0,Furnished,Independent House,125.44,Standalone house with private space
+1317,1,2,Dindigul,14,1,Semi-Furnished,Apartment,33.77,High-rise living with amenities
+3067,5,4,Kumbakonam,3,2,Semi-Furnished,Independent House,26.9,Standalone house with private space
+4032,4,4,Ariyalur,1,2,Unfurnished,Independent House,24.1,Standalone house with private space
+5164,5,4,Tiruchirappalli,2,9,Furnished,Villa,1000.0,Luxury living with premium amenities
+3033,5,4,Kancheepuram,2,0,Unfurnished,Independent House,70.6,Standalone house with private space
+3115,4,4,Thoothukudi,1,7,Semi-Furnished,Independent House,78.48,Standalone house with private space
+1219,1,1,Erode,19,3,Furnished,Apartment,67.46,High-rise living with amenities
+3098,0,0,Dindigul,0,0,Unfurnished,Plot,38.81,Land for construction or investment
+4257,0,0,Krishnagiri,0,1,Unfurnished,Plot,24.18,Land for construction or investment
+4896,5,4,Ramanathapuram,2,6,Furnished,Villa,181.86,Luxury living with premium amenities
+1904,2,2,Salem,3,3,Unfurnished,Independent House,108.69,Standalone house with private space
+5020,4,4,Tiruchirappalli,2,16,Furnished,Villa,1000.0,Luxury living with premium amenities
+3153,5,4,Hosur,2,0,Semi-Furnished,Independent House,95.4,Standalone house with private space
+3609,0,0,Thanjavur,0,1,Unfurnished,Plot,54.88,Land for construction or investment
+2589,3,4,Karaikudi,3,0,Unfurnished,Independent House,23.9,Standalone house with private space
+3854,3,4,Tiruvannamalai,1,4,Unfurnished,Independent House,88.53,Standalone house with private space
+6336,0,0,Tiruvannamalai,0,0,Unfurnished,Plot,25.91,Land for construction or investment
+3332,4,4,Ariyalur,2,2,Furnished,Independent House,49.6,Standalone house with private space
+6140,4,4,Chennai,1,5,Semi-Furnished,Villa,698.32,Luxury living with premium amenities
+4189,6,4,Erode,1,12,Furnished,Villa,157.55,Luxury living with premium amenities
+2161,3,4,Pudukkottai,2,1,Unfurnished,Independent House,34.04,Standalone house with private space
+3658,3,3,Tirupathur,3,6,Semi-Furnished,Independent House,69.74,Standalone house with private space
+1128,2,3,Coimbatore,22,0,Semi-Furnished,Apartment,67.19,High-rise living with amenities
+4164,6,4,Tiruvannamalai,1,0,Furnished,Villa,196.45,Luxury living with premium amenities
+4393,2,2,Perambalur,3,15,Furnished,Independent House,33.95,Standalone house with private space
+1928,2,2,Nagercoil,1,3,Semi-Furnished,Independent House,57.51,Standalone house with private space
+3123,5,4,Tirunelveli,1,5,Unfurnished,Independent House,106.51,Standalone house with private space
+5214,0,0,Nagercoil,0,8,Unfurnished,Plot,27.13,Land for construction or investment
+4642,6,4,Erode,1,3,Furnished,Villa,162.23,Luxury living with premium amenities
+1525,4,4,Tiruppur,3,0,Unfurnished,Independent House,91.69,Standalone house with private space
+4022,2,2,Vellore,1,0,Furnished,Independent House,138.14,Standalone house with private space
+2050,2,2,Viluppuram,3,0,Unfurnished,Independent House,29.91,Standalone house with private space
+4733,4,4,Kancheepuram,2,9,Semi-Furnished,Villa,180.98,Luxury living with premium amenities
+4856,0,0,Ariyalur,0,16,Unfurnished,Plot,66.76,Land for construction or investment
+3392,5,4,Tiruppur,3,1,Semi-Furnished,Independent House,234.11,Standalone house with private space
+3401,5,4,Vellore,1,2,Semi-Furnished,Villa,136.76,Luxury living with premium amenities
+3308,5,4,Nagapattinam,3,4,Furnished,Independent House,72.36,Standalone house with private space
+5784,0,0,Thoothukudi,0,19,Unfurnished,Plot,137.01,Land for construction or investment
+4338,4,4,Dharmapuri,1,1,Furnished,Villa,121.04,Luxury living with premium amenities
+6138,0,0,Kumbakonam,0,7,Unfurnished,Plot,48.11,Land for construction or investment
+5528,0,0,Ariyalur,0,0,Unfurnished,Plot,22.12,Land for construction or investment
+4202,3,4,Thoothukudi,1,1,Unfurnished,Independent House,120.24,Standalone house with private space
+5213,0,0,Vellore,0,5,Unfurnished,Plot,67.18,Land for construction or investment
+879,1,1,Ariyalur,16,4,Furnished,Apartment,16.54,High-rise living with amenities
+3314,3,3,Ariyalur,1,7,Semi-Furnished,Independent House,60.19,Standalone house with private space
+2791,3,4,Kancheepuram,2,0,Semi-Furnished,Independent House,117.3,Standalone house with private space
+1149,2,2,Chennai,21,2,Unfurnished,Apartment,165.72,High-rise living with amenities
+795,4,4,Chennai,18,1,Semi-Furnished,Apartment,79.08,High-rise living with amenities
+6406,0,0,Udhagamandalam,0,9,Unfurnished,Plot,52.34,Land for construction or investment
+4794,0,0,Perambalur,0,2,Unfurnished,Plot,33.65,Land for construction or investment
+3177,2,3,Pudukkottai,2,0,Unfurnished,Independent House,65.36,Standalone house with private space
+1744,3,4,Hosur,7,0,Unfurnished,Apartment,36.9,High-rise living with amenities
+1080,3,3,Viluppuram,18,1,Unfurnished,Apartment,8.59,High-rise living with amenities
+3496,3,3,Udhagamandalam,1,24,Unfurnished,Independent House,60.79,Standalone house with private space
+1098,3,3,Krishnagiri,10,0,Unfurnished,Apartment,13.04,High-rise living with amenities
+4350,5,4,Pudukkottai,2,2,Furnished,Villa,147.68,Luxury living with premium amenities
+7481,0,0,Ramanathapuram,0,7,Unfurnished,Plot,86.65,Land for construction or investment
+3133,3,4,Perambalur,1,7,Semi-Furnished,Villa,68.64,Luxury living with premium amenities
+7011,0,0,Tirunelveli,0,1,Unfurnished,Plot,224.9,Land for construction or investment
+2544,0,0,Hosur,0,5,Unfurnished,Plot,38.77,Land for construction or investment
+1402,4,4,Sivaganga,7,1,Furnished,Apartment,26.44,High-rise living with amenities
+1154,1,1,Dharmapuri,25,1,Furnished,Apartment,22.46,High-rise living with amenities
+2364,5,4,Tirunelveli,1,0,Furnished,Independent House,76.24,Standalone house with private space
+2728,2,2,Ariyalur,3,15,Semi-Furnished,Independent House,22.24,Standalone house with private space
+6529,0,0,Karaikudi,0,4,Unfurnished,Plot,36.04,Land for construction or investment
+1709,3,4,Dharmapuri,14,3,Furnished,Apartment,38.36,High-rise living with amenities
+3435,5,4,Ariyalur,1,7,Furnished,Villa,79.71,Luxury living with premium amenities
+4101,3,3,Madurai,1,11,Semi-Furnished,Villa,358.9,Luxury living with premium amenities
+3504,0,0,Pudukkottai,0,14,Unfurnished,Plot,29.58,Land for construction or investment
+4810,6,4,Tirupathur,1,7,Semi-Furnished,Villa,59.25,Luxury living with premium amenities
+6882,0,0,Pudukkottai,0,3,Unfurnished,Plot,30.62,Land for construction or investment
+2032,5,4,Dharmapuri,2,4,Semi-Furnished,Independent House,38.97,Standalone house with private space
+4987,5,4,Tiruppur,2,1,Unfurnished,Villa,414.05,Luxury living with premium amenities
+3591,3,3,Krishnagiri,3,1,Semi-Furnished,Independent House,45.78,Standalone house with private space
+1030,4,4,Tiruppur,10,0,Furnished,Apartment,40.98,High-rise living with amenities
+1593,0,0,Thanjavur,0,8,Unfurnished,Plot,9.08,Land for construction or investment
+3132,4,4,Sivaganga,1,9,Unfurnished,Independent House,34.61,Standalone house with private space
+7353,0,0,Hosur,0,7,Unfurnished,Plot,216.14,Land for construction or investment
+3928,4,4,Chennai,1,5,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+646,4,4,Theni,16,2,Furnished,Apartment,6.82,High-rise living with amenities
+3213,2,3,Ramanathapuram,1,0,Semi-Furnished,Independent House,69.1,Standalone house with private space
+1248,2,3,Madurai,23,0,Semi-Furnished,Apartment,85.63,High-rise living with amenities
+2675,3,3,Nagapattinam,2,2,Furnished,Independent House,23.98,Standalone house with private space
+4486,0,0,Kallakurichi,0,18,Unfurnished,Plot,45.86,Land for construction or investment
+3022,5,4,Ramanathapuram,1,1,Furnished,Independent House,56.59,Standalone house with private space
+3912,6,4,Hosur,2,1,Furnished,Villa,405.98,Luxury living with premium amenities
+3871,0,0,Erode,0,0,Unfurnished,Plot,48.65,Land for construction or investment
+3452,2,3,Erode,3,6,Semi-Furnished,Independent House,65.47,Standalone house with private space
+2234,5,4,Ramanathapuram,1,9,Unfurnished,Independent House,26.93,Standalone house with private space
+1849,5,4,Tirupathur,2,1,Semi-Furnished,Independent House,28.77,Standalone house with private space
+2548,5,4,Karaikudi,1,6,Furnished,Independent House,40.89,Standalone house with private space
+4803,0,0,Tiruppur,0,2,Unfurnished,Plot,183.24,Land for construction or investment
+6193,0,0,Tiruvannamalai,0,11,Unfurnished,Plot,81.31,Land for construction or investment
+2601,5,4,Sivaganga,2,4,Furnished,Independent House,45.22,Standalone house with private space
+6422,4,4,Erode,2,5,Furnished,Villa,446.63,Luxury living with premium amenities
+5627,0,0,Hosur,0,6,Unfurnished,Plot,67.25,Land for construction or investment
+920,1,2,Tiruppur,1,0,Semi-Furnished,Apartment,21.5,High-rise living with amenities
+3278,3,4,Nagapattinam,1,15,Semi-Furnished,Independent House,30.54,Standalone house with private space
+7602,0,0,Perambalur,0,0,Unfurnished,Plot,103.82,Land for construction or investment
+1334,1,1,Erode,5,1,Unfurnished,Apartment,53.59,High-rise living with amenities
+3245,0,0,Dharmapuri,0,6,Unfurnished,Plot,27.94,Land for construction or investment
+2744,2,2,Salem,3,3,Semi-Furnished,Independent House,174.89,Standalone house with private space
+5875,0,0,Tenkasi,0,3,Unfurnished,Plot,86.62,Land for construction or investment
+1321,3,4,Madurai,16,8,Furnished,Apartment,131.97,High-rise living with amenities
+5225,0,0,Karaikudi,0,5,Unfurnished,Plot,57.44,Land for construction or investment
+2786,4,4,Tiruppur,1,12,Unfurnished,Independent House,50.57,Standalone house with private space
+4196,5,4,Thoothukudi,1,5,Unfurnished,Independent House,146.21,Standalone house with private space
+3443,5,4,Dharmapuri,2,1,Unfurnished,Independent House,73.45,Standalone house with private space
+6132,0,0,Nagercoil,0,8,Unfurnished,Plot,88.58,Land for construction or investment
+4662,0,0,Thanjavur,0,2,Unfurnished,Plot,50.56,Land for construction or investment
+3849,0,0,Nagercoil,0,19,Unfurnished,Plot,40.61,Land for construction or investment
+6159,0,0,Ariyalur,0,6,Unfurnished,Plot,86.32,Land for construction or investment
+6668,0,0,Karaikudi,0,4,Unfurnished,Plot,110.87,Land for construction or investment
+2996,2,2,Nagapattinam,2,2,Semi-Furnished,Independent House,30.87,Standalone house with private space
+6503,0,0,Thanjavur,0,0,Unfurnished,Plot,51.86,Land for construction or investment
+5695,4,4,Chennai,2,2,Furnished,Villa,1000.0,Luxury living with premium amenities
+5849,3,4,Thanjavur,1,0,Furnished,Villa,260.55,Luxury living with premium amenities
+1988,4,4,Sivaganga,1,6,Unfurnished,Independent House,23.69,Standalone house with private space
+2761,2,3,Nagercoil,1,8,Semi-Furnished,Independent House,52.28,Standalone house with private space
+1291,1,2,Coimbatore,10,0,Unfurnished,Apartment,178.71,High-rise living with amenities
+1164,1,1,Madurai,16,3,Unfurnished,Apartment,142.92,High-rise living with amenities
+3465,4,4,Nagercoil,1,0,Semi-Furnished,Independent House,58.96,Standalone house with private space
+3280,5,4,Pudukkottai,3,8,Furnished,Independent House,30.23,Standalone house with private space
+539,1,1,Erode,5,0,Unfurnished,Apartment,14.73,High-rise living with amenities
+3731,2,2,Sivaganga,3,10,Furnished,Independent House,50.96,Standalone house with private space
+4781,0,0,Chennai,0,1,Unfurnished,Plot,475.87,Land for construction or investment
+905,3,4,Udhagamandalam,9,10,Semi-Furnished,Apartment,21.39,High-rise living with amenities
+1450,2,3,Vellore,21,1,Semi-Furnished,Apartment,31.3,High-rise living with amenities
+6425,0,0,Krishnagiri,0,4,Unfurnished,Plot,81.43,Land for construction or investment
+7317,0,0,Karaikudi,0,11,Unfurnished,Plot,102.21,Land for construction or investment
+5891,0,0,Thanjavur,0,0,Unfurnished,Plot,28.57,Land for construction or investment
+4630,6,4,Thanjavur,2,3,Semi-Furnished,Villa,92.72,Luxury living with premium amenities
+5715,0,0,Kallakurichi,0,1,Unfurnished,Plot,63.45,Land for construction or investment
+3955,0,0,Erode,0,4,Unfurnished,Plot,77.71,Land for construction or investment
+2098,5,4,Kallakurichi,1,2,Unfurnished,Independent House,17.34,Standalone house with private space
+971,1,1,Erode,8,0,Unfurnished,Apartment,28.46,High-rise living with amenities
+7800,0,0,Krishnagiri,0,7,Unfurnished,Plot,44.84,Land for construction or investment
+2642,3,4,Nagapattinam,3,5,Semi-Furnished,Independent House,34.14,Standalone house with private space
+666,4,4,Ariyalur,7,2,Unfurnished,Apartment,7.19,High-rise living with amenities
+4844,3,3,Dharmapuri,1,14,Furnished,Villa,65.19,Luxury living with premium amenities
+4451,4,4,Madurai,1,5,Semi-Furnished,Villa,1000.0,Luxury living with premium amenities
+3744,2,2,Pudukkottai,3,1,Furnished,Independent House,92.99,Standalone house with private space
+7672,0,0,Hosur,0,2,Unfurnished,Plot,223.25,Land for construction or investment
+1032,4,4,Chennai,23,1,Unfurnished,Apartment,90.41,High-rise living with amenities
+3173,5,4,Kancheepuram,1,1,Semi-Furnished,Independent House,123.97,Standalone house with private space
+6015,0,0,Karaikudi,0,0,Unfurnished,Plot,91.61,Land for construction or investment
+5427,0,0,Krishnagiri,0,3,Unfurnished,Plot,50.09,Land for construction or investment
+4769,5,4,Coimbatore,1,6,Furnished,Villa,1000.0,Luxury living with premium amenities
+4075,5,4,Viluppuram,2,6,Semi-Furnished,Villa,98.88,Luxury living with premium amenities
+2730,0,0,Udhagamandalam,0,2,Unfurnished,Plot,42.76,Land for construction or investment
+886,4,4,Coimbatore,22,1,Furnished,Apartment,87.68,High-rise living with amenities
+2944,2,2,Sivaganga,2,1,Semi-Furnished,Independent House,79.79,Standalone house with private space
+3325,0,0,Tenkasi,0,1,Unfurnished,Plot,41.9,Land for construction or investment
+5810,0,0,Pudukkottai,0,4,Unfurnished,Plot,25.23,Land for construction or investment
+5604,0,0,Viluppuram,0,0,Unfurnished,Plot,55.81,Land for construction or investment
+2635,2,3,Nagapattinam,3,4,Unfurnished,Independent House,48.91,Standalone house with private space
+5092,0,0,Karur,0,4,Unfurnished,Plot,42.27,Land for construction or investment
+2133,3,4,Chennai,3,0,Unfurnished,Independent House,273.53,Standalone house with private space
+6744,0,0,Nagapattinam,0,16,Unfurnished,Plot,39.47,Land for construction or investment
+6717,0,0,Kallakurichi,0,6,Unfurnished,Plot,68.53,Land for construction or investment
+2234,2,3,Dindigul,1,4,Unfurnished,Independent House,62.29,Standalone house with private space
+2251,2,3,Perambalur,2,4,Semi-Furnished,Independent House,20.51,Standalone house with private space
+4123,0,0,Theni,0,10,Unfurnished,Plot,25.66,Land for construction or investment
+3367,2,3,Dindigul,3,1,Furnished,Independent House,77.35,Standalone house with private space
+1246,4,4,Sivaganga,17,4,Furnished,Apartment,22.34,High-rise living with amenities
+6047,6,4,Sivaganga,1,2,Furnished,Villa,74.24,Luxury living with premium amenities
+7254,0,0,Tirunelveli,0,0,Unfurnished,Plot,181.78,Land for construction or investment
+716,4,4,Karur,13,2,Semi-Furnished,Apartment,11.41,High-rise living with amenities
+6271,0,0,Tirupathur,0,15,Unfurnished,Plot,78.89,Land for construction or investment
+7186,0,0,Viluppuram,0,1,Unfurnished,Plot,91.18,Land for construction or investment
+4665,3,3,Vellore,1,5,Furnished,Villa,411.29,Luxury living with premium amenities
+2984,4,4,Tiruppur,2,0,Semi-Furnished,Independent House,85.72,Standalone house with private space
+4825,3,3,Tiruppur,1,6,Semi-Furnished,Villa,296.86,Luxury living with premium amenities
+2912,2,3,Tenkasi,2,1,Semi-Furnished,Independent House,30.45,Standalone house with private space
+6739,0,0,Karaikudi,0,2,Unfurnished,Plot,79.62,Land for construction or investment
+1645,2,2,Coimbatore,17,5,Semi-Furnished,Apartment,176.43,High-rise living with amenities
+3920,2,3,Karur,2,1,Semi-Furnished,Independent House,68.75,Standalone house with private space
+2664,5,4,Erode,1,1,Unfurnished,Independent House,60.79,Standalone house with private space
+1224,4,4,Udhagamandalam,12,10,Furnished,Apartment,21.51,High-rise living with amenities
+927,2,3,Nagercoil,17,1,Furnished,Apartment,17.96,High-rise living with amenities
+4309,4,4,Perambalur,2,1,Furnished,Villa,126.73,Luxury living with premium amenities
+2955,4,4,Thoothukudi,1,6,Furnished,Independent House,139.4,Standalone house with private space
+4426,0,0,Krishnagiri,0,4,Unfurnished,Plot,74.18,Land for construction or investment
+2613,4,4,Karaikudi,3,15,Semi-Furnished,Independent House,29.12,Standalone house with private space
+3159,2,3,Hosur,3,9,Semi-Furnished,Independent House,170.02,Standalone house with private space
+1291,2,3,Tiruvannamalai,25,13,Furnished,Apartment,24.63,High-rise living with amenities
+3314,2,3,Karaikudi,2,3,Semi-Furnished,Independent House,94.26,Standalone house with private space
+1286,4,4,Theni,5,6,Furnished,Apartment,21.71,High-rise living with amenities
+3762,5,4,Karaikudi,1,6,Furnished,Villa,103.48,Luxury living with premium amenities
+933,1,1,Dindigul,7,2,Unfurnished,Apartment,8.03,High-rise living with amenities
+5556,0,0,Ramanathapuram,0,12,Unfurnished,Plot,71.15,Land for construction or investment
+3715,3,4,Dharmapuri,3,1,Unfurnished,Independent House,69.42,Standalone house with private space
+9045,0,0,Thoothukudi,0,2,Unfurnished,Plot,162.27,Land for construction or investment
+1236,3,3,Tirunelveli,4,7,Semi-Furnished,Apartment,22.1,High-rise living with amenities
+1354,3,4,Coimbatore,13,3,Semi-Furnished,Apartment,88.84,High-rise living with amenities
+770,2,3,Karur,13,6,Semi-Furnished,Apartment,12.72,High-rise living with amenities
+6539,0,0,Krishnagiri,0,2,Unfurnished,Plot,29.65,Land for construction or investment
+4328,2,2,Dindigul,1,13,Semi-Furnished,Independent House,102.78,Standalone house with private space
+932,1,1,Tiruchirappalli,12,0,Furnished,Apartment,151.56,High-rise living with amenities
+4675,0,0,Tirunelveli,0,2,Unfurnished,Plot,77.87,Land for construction or investment
+3573,3,4,Madurai,2,0,Semi-Furnished,Independent House,623.93,Standalone house with private space
+1157,1,1,Kumbakonam,25,0,Semi-Furnished,Apartment,13.43,High-rise living with amenities
+2620,0,0,Perambalur,0,3,Unfurnished,Plot,11.17,Land for construction or investment
+2671,5,4,Thoothukudi,1,5,Semi-Furnished,Independent House,155.56,Standalone house with private space
+3962,4,4,Ariyalur,1,1,Unfurnished,Independent House,26.81,Standalone house with private space
+5081,0,0,Ramanathapuram,0,0,Unfurnished,Plot,21.33,Land for construction or investment
+1070,2,3,Tiruchirappalli,6,1,Unfurnished,Apartment,76.66,High-rise living with amenities
+6685,0,0,Tiruvannamalai,0,8,Unfurnished,Plot,63.23,Land for construction or investment
+1246,2,3,Salem,23,5,Semi-Furnished,Apartment,41.21,High-rise living with amenities
+2779,4,4,Kumbakonam,3,1,Unfurnished,Independent House,63.24,Standalone house with private space
+2591,2,2,Nagercoil,2,1,Furnished,Independent House,79.04,Standalone house with private space
+1985,2,2,Nagercoil,10,2,Semi-Furnished,Apartment,21.67,High-rise living with amenities
+1502,2,3,Tiruppur,21,2,Semi-Furnished,Apartment,70.86,High-rise living with amenities
+1286,4,4,Madurai,3,1,Unfurnished,Apartment,160.08,High-rise living with amenities
+5547,6,4,Coimbatore,1,12,Semi-Furnished,Villa,787.76,Luxury living with premium amenities
+4874,3,4,Tiruchirappalli,1,2,Furnished,Villa,1000.0,Luxury living with premium amenities
+5991,0,0,Karaikudi,0,3,Unfurnished,Plot,54.25,Land for construction or investment
+5155,0,0,Sivaganga,0,4,Unfurnished,Plot,52.33,Land for construction or investment
+4222,0,0,Karur,0,3,Unfurnished,Plot,59.01,Land for construction or investment
+3244,5,4,Karaikudi,3,5,Furnished,Independent House,48.73,Standalone house with private space
+5029,0,0,Nagercoil,0,9,Unfurnished,Plot,40.38,Land for construction or investment
+6130,0,0,Viluppuram,0,2,Unfurnished,Plot,50.78,Land for construction or investment
+1321,3,4,Chennai,6,4,Semi-Furnished,Apartment,74.83,High-rise living with amenities
+6210,0,0,Madurai,0,0,Unfurnished,Plot,432.88,Land for construction or investment
+2382,4,4,Tirunelveli,2,5,Unfurnished,Independent House,105.77,Standalone house with private space
+2721,3,3,Dharmapuri,3,0,Semi-Furnished,Independent House,34.58,Standalone house with private space
+4704,6,4,Kancheepuram,1,0,Furnished,Villa,302.42,Luxury living with premium amenities
+6963,0,0,Karaikudi,0,3,Unfurnished,Plot,101.41,Land for construction or investment
+5918,5,4,Madurai,1,0,Furnished,Villa,717.58,Luxury living with premium amenities
+2526,4,4,Thanjavur,1,0,Semi-Furnished,Independent House,73.01,Standalone house with private space
+3612,0,0,Theni,0,1,Unfurnished,Plot,34.77,Land for construction or investment
+9140,0,0,Krishnagiri,0,1,Unfurnished,Plot,51.67,Land for construction or investment
+6149,0,0,Tiruppur,0,0,Unfurnished,Plot,100.23,Land for construction or investment
+3433,0,0,Kallakurichi,0,1,Unfurnished,Plot,26.1,Land for construction or investment
+2623,2,2,Tiruppur,1,16,Semi-Furnished,Independent House,123.02,Standalone house with private space
+6021,3,3,Ramanathapuram,2,2,Furnished,Villa,176.48,Luxury living with premium amenities
+8632,0,0,Dindigul,0,2,Unfurnished,Plot,89.03,Land for construction or investment
+4247,4,4,Ariyalur,3,6,Unfurnished,Independent House,77.18,Standalone house with private space
+1260,1,2,Ariyalur,21,0,Semi-Furnished,Apartment,12.39,High-rise living with amenities
+1546,0,0,Kumbakonam,0,10,Unfurnished,Plot,13.2,Land for construction or investment
+5003,5,4,Thoothukudi,2,4,Semi-Furnished,Villa,265.21,Luxury living with premium amenities
+3986,4,4,Tiruppur,2,4,Unfurnished,Villa,132.73,Luxury living with premium amenities
+5628,0,0,Krishnagiri,0,0,Unfurnished,Plot,74.89,Land for construction or investment
+4156,0,0,Hosur,0,5,Unfurnished,Plot,105.39,Land for construction or investment
+2727,5,4,Sivaganga,3,1,Unfurnished,Independent House,34.33,Standalone house with private space
+6787,0,0,Viluppuram,0,1,Unfurnished,Plot,31.09,Land for construction or investment
+5148,0,0,Nagapattinam,0,3,Unfurnished,Plot,63.04,Land for construction or investment
+5050,0,0,Krishnagiri,0,7,Unfurnished,Plot,62.48,Land for construction or investment
+1135,1,2,Kallakurichi,22,0,Semi-Furnished,Apartment,13.18,High-rise living with amenities
+9431,0,0,Kallakurichi,0,4,Unfurnished,Plot,40.88,Land for construction or investment
+834,4,4,Viluppuram,11,5,Semi-Furnished,Apartment,16.21,High-rise living with amenities
+5280,4,4,Madurai,2,9,Furnished,Villa,959.62,Luxury living with premium amenities
+4172,4,4,Karur,2,8,Semi-Furnished,Independent House,97.18,Standalone house with private space
+5420,0,0,Karaikudi,0,2,Unfurnished,Plot,63.37,Land for construction or investment
+6223,4,4,Thanjavur,1,7,Furnished,Villa,217.29,Luxury living with premium amenities
+2120,2,3,Chennai,1,9,Unfurnished,Independent House,357.12,Standalone house with private space
+4797,6,4,Tenkasi,1,10,Furnished,Villa,164.88,Luxury living with premium amenities
+4199,3,3,Sivaganga,2,2,Furnished,Villa,59.4,Luxury living with premium amenities
+4936,4,4,Tirunelveli,2,8,Semi-Furnished,Villa,230.99,Luxury living with premium amenities
+5435,0,0,Kallakurichi,0,0,Unfurnished,Plot,40.13,Land for construction or investment
+1166,3,3,Sivaganga,18,10,Semi-Furnished,Apartment,16.91,High-rise living with amenities
+1390,4,4,Chennai,22,17,Unfurnished,Apartment,106.47,High-rise living with amenities
+2753,5,4,Kancheepuram,1,0,Furnished,Villa,131.71,Luxury living with premium amenities
+978,1,2,Thanjavur,18,2,Semi-Furnished,Apartment,19.07,High-rise living with amenities
+5816,0,0,Karaikudi,0,8,Unfurnished,Plot,61.79,Land for construction or investment
+2685,0,0,Kancheepuram,0,1,Unfurnished,Plot,78.87,Land for construction or investment
+6429,0,0,Pudukkottai,0,2,Unfurnished,Plot,44.81,Land for construction or investment
+2583,5,4,Karur,1,2,Semi-Furnished,Independent House,26.28,Standalone house with private space
+5223,0,0,Theni,0,3,Unfurnished,Plot,72.06,Land for construction or investment
+6845,0,0,Krishnagiri,0,6,Unfurnished,Plot,79.73,Land for construction or investment
+6274,6,4,Nagercoil,2,0,Semi-Furnished,Villa,154.26,Luxury living with premium amenities
+3434,4,4,Tenkasi,2,3,Semi-Furnished,Independent House,39.89,Standalone house with private space
+827,4,4,Madurai,19,0,Furnished,Apartment,108.56,High-rise living with amenities
+6398,0,0,Vellore,0,3,Unfurnished,Plot,162.43,Land for construction or investment
+5668,3,4,Coimbatore,2,0,Furnished,Villa,1000.0,Luxury living with premium amenities
+3304,3,3,Thanjavur,3,7,Unfurnished,Independent House,66.96,Standalone house with private space
+7683,0,0,Hosur,0,6,Unfurnished,Plot,193.62,Land for construction or investment
+1173,1,1,Chennai,17,0,Semi-Furnished,Apartment,142.03,High-rise living with amenities
+1549,2,2,Udhagamandalam,9,5,Semi-Furnished,Apartment,36.01,High-rise living with amenities
+3935,4,4,Pudukkottai,1,0,Unfurnished,Independent House,86.55,Standalone house with private space
+1347,2,2,Ramanathapuram,24,1,Semi-Furnished,Apartment,18.51,High-rise living with amenities
+5944,0,0,Udhagamandalam,0,11,Unfurnished,Plot,29.76,Land for construction or investment
+1281,4,4,Dindigul,10,7,Semi-Furnished,Apartment,13.87,High-rise living with amenities
+6699,4,4,Nagercoil,1,10,Furnished,Villa,271.98,Luxury living with premium amenities
+3714,2,3,Erode,1,4,Semi-Furnished,Independent House,129.96,Standalone house with private space
+2311,2,2,Udhagamandalam,3,3,Unfurnished,Independent House,65.46,Standalone house with private space
+1262,4,4,Tiruvannamalai,17,6,Semi-Furnished,Apartment,18.73,High-rise living with amenities
+2434,4,4,Dharmapuri,1,1,Unfurnished,Independent House,49.24,Standalone house with private space
+965,2,3,Chennai,18,1,Semi-Furnished,Apartment,172.56,High-rise living with amenities
+4944,0,0,Tirupathur,0,11,Unfurnished,Plot,36.07,Land for construction or investment
+3391,0,0,Thoothukudi,0,3,Unfurnished,Plot,44.35,Land for construction or investment
+892,4,4,Vellore,6,8,Semi-Furnished,Apartment,25.08,High-rise living with amenities
+4012,4,4,Ramanathapuram,2,5,Furnished,Independent House,101.29,Standalone house with private space
